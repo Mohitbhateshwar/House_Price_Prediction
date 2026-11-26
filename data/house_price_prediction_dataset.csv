@@ -1,0 +1,1201 @@
+city,area_sqft,bedrooms,bathrooms,property_type,age_years,floor,total_floors,parking_spaces,furnishing_status,distance_to_city_center_km,amenities_count,near_metro,price_lakhs
+Mumbai,908,3,,Villa,15,15,20,2,Unfurnished,5.4,9,Yes,219.27
+Bengaluru,977,3,4.0,Apartment,4,11,15,1,Semi-furnished,2.1,8,No,168.02
+Mumbai,2802,6,6.0,Apartment,26,13,20,1,Semi-furnished,4.7,10,No,267.61
+Chennai,2441,4,4.0,Apartment,27,9,17,2,Furnished,1.5,5,No,206.12
+Hyderabad,1224,2,2.0,Villa,1,1,12,1,Semi-furnished,3.4,0,No,148.09
+Delhi,1250,3,3.0,Independent House,7,0,7,1,Semi-furnished,4.1,5,No,188.39
+Mumbai,818,1,1.0,Independent House,13,0,3,1,Unfurnished,9.1,5,No,204.19
+Mumbai,450,1,1.0,Villa,26,12,21,1,Semi-furnished,3.3,7,Yes,186.21
+Hyderabad,1386,2,2.0,Apartment,2,10,11,1,Unfurnished,2.3,2,No,155.68
+Pune,901,3,3.0,Villa,29,15,28,2,Unfurnished,5.1,7,Yes,168.54
+Bengaluru,1403,2,3.0,Apartment,11,18,30,1,Furnished,6.0,4,Yes,182.81
+Delhi,570,1,1.0,Independent House,4,3,7,1,Semi-furnished,2.2,7,Yes,156.46
+Chennai,1031,2,2.0,Independent House,31,20,24,1,Semi-furnished,1.7,4,Yes,153.67
+Mumbai,1532,2,3.0,Villa,3,19,20,2,Unfurnished,1.8,4,No,270.4
+Pune,1651,3,4.0,Apartment,4,12,18,0,Unfurnished,9.1,2,Yes,176.68
+Hyderabad,1680,3,3.0,Independent House,34,11,12,1,Semi-furnished,5.8,9,No,175.34
+Pune,724,1,1.0,Apartment,18,3,18,1,Semi-furnished,3.1,0,Yes,102.46
+Hyderabad,1920,4,4.0,Apartment,16,3,6,1,Semi-furnished,8.2,2,Yes,203.66
+Mumbai,1010,1,1.0,Apartment,24,0,10,1,Unfurnished,2.2,4,Yes,177.01
+Chennai,1798,3,2.0,Apartment,22,13,22,1,Unfurnished,3.8,1,Yes,184.61
+Mumbai,1444,3,3.0,Apartment,22,9,13,1,Semi-furnished,1.5,10,No,212.18
+Bengaluru,693,1,1.0,Apartment,0,4,17,1,Semi-furnished,7.9,3,Yes,150.9
+Delhi,1276,1,1.0,Apartment,19,2,4,1,Unfurnished,2.1,2,Yes,169.92
+Delhi,1651,3,3.0,Apartment,10,1,15,1,Unfurnished,2.1,2,Yes,187.78
+Mumbai,1787,4,4.0,Apartment,29,13,25,1,Unfurnished,5.2,2,No,234.83
+Hyderabad,1372,2,2.0,Apartment,18,14,24,1,Unfurnished,0.4,7,No,145.4
+Pune,2292,3,3.0,Independent House,4,13,27,1,Semi-furnished,1.2,5,No,231.7
+Hyderabad,2004,4,5.0,Apartment,31,2,9,0,Unfurnished,6.5,2,No,164.98
+Hyderabad,1309,1,1.0,Independent House,10,0,5,1,Semi-furnished,1.8,9,No,162.76
+Chennai,1863,4,4.0,Independent House,9,2,5,2,Semi-furnished,16.1,7,Yes,211.18
+Mumbai,2514,4,4.0,Apartment,33,15,29,0,Furnished,4.5,4,Yes,291.05
+Delhi,2528,4,3.0,Apartment,27,15,22,1,Furnished,0.8,5,Yes,244.86
+Bengaluru,775,1,1.0,Apartment,30,6,19,1,Unfurnished,10.6,7,Yes,95.68
+Bengaluru,940,2,2.0,Apartment,23,1,6,2,Unfurnished,4.5,1,Yes,134.72
+Pune,2267,4,4.0,Apartment,32,6,21,1,Unfurnished,3.5,8,Yes,208.96
+Hyderabad,868,2,2.0,Apartment,4,17,31,1,Semi-furnished,4.5,2,Yes,130.67
+Hyderabad,723,1,1.0,Apartment,21,3,8,1,Unfurnished,0.8,0,Yes,127.92
+Pune,1183,3,2.0,Apartment,10,16,24,1,Unfurnished,3.9,5,Yes,164.07
+Hyderabad,1681,3,3.0,Apartment,14,9,21,2,Unfurnished,1.9,9,Yes,181.36
+Chennai,1394,2,3.0,Independent House,8,2,6,2,Unfurnished,3.7,8,No,156.4
+Bengaluru,1092,1,1.0,Apartment,7,19,20,1,Semi-furnished,2.8,3,No,147.45
+Mumbai,1079,1,1.0,Apartment,15,10,15,1,Semi-furnished,4.3,4,Yes,193.7
+Chennai,1058,2,1.0,Apartment,33,14,23,1,Semi-furnished,3.1,6,Yes,143.16
+Bengaluru,966,2,2.0,Apartment,22,2,5,0,Furnished,2.6,2,Yes,154.72
+Mumbai,2705,3,2.0,Apartment,12,7,13,2,Unfurnished,1.7,9,Yes,305.96
+Mumbai,1614,3,3.0,Apartment,15,13,27,1,Unfurnished,0.8,3,Yes,247.04
+Bengaluru,1938,3,3.0,Apartment,19,13,15,1,Unfurnished,0.6,2,Yes,212.82
+Bengaluru,1181,3,3.0,Apartment,8,1,2,1,Semi-furnished,1.2,1,No,159.54
+Chennai,1348,1,1.0,Apartment,18,12,19,1,Semi-furnished,6.2,7,No,143.95
+Hyderabad,1058,1,1.0,Apartment,25,19,20,0,Unfurnished,1.6,0,No,123.07
+Hyderabad,450,2,1.0,Apartment,8,16,17,1,Furnished,2.3,8,No,125.93
+Hyderabad,692,2,2.0,Villa,21,4,7,1,Unfurnished,2.3,10,No,130.16
+Mumbai,454,1,2.0,Apartment,25,19,21,1,Unfurnished,2.8,1,No,136.96
+Chennai,450,1,1.0,Apartment,18,14,27,1,Semi-furnished,5.5,1,No,78.58
+Chennai,793,2,2.0,Apartment,10,1,3,2,Furnished,3.1,10,No,121.01
+Mumbai,2179,2,2.0,Independent House,19,2,10,0,Semi-furnished,7.0,1,No,231.92
+Pune,1426,1,1.0,Independent House,28,19,30,1,Furnished,1.3,4,No,169.75
+Pune,2160,4,4.0,Independent House,7,4,14,1,Unfurnished,6.5,9,Yes,231.02
+Hyderabad,1676,4,4.0,Apartment,20,2,12,0,Semi-furnished,9.8,1,Yes,149.16
+Hyderabad,1880,3,3.0,Apartment,24,9,15,1,Furnished,3.9,7,Yes,192.29
+Chennai,955,2,2.0,Independent House,11,11,25,1,Semi-furnished,1.5,4,Yes,146.02
+Pune,1738,4,4.0,Apartment,13,12,14,0,Unfurnished,5.6,4,Yes,183.35
+Pune,1851,5,6.0,Villa,31,13,15,0,Furnished,3.9,10,Yes,213.97
+Mumbai,1133,2,2.0,Apartment,13,20,33,1,Unfurnished,4.9,7,Yes,191.07
+Chennai,1758,3,4.0,Apartment,21,15,17,1,Unfurnished,7.1,3,Yes,176.7
+Pune,1761,4,4.0,Apartment,5,0,3,1,Furnished,2.9,10,No,178.29
+Pune,1148,1,2.0,Apartment,33,1,4,1,Furnished,2.6,6,Yes,130.79
+Bengaluru,832,2,3.0,Independent House,21,0,1,1,Furnished,18.1,1,Yes,126.93
+Hyderabad,799,1,1.0,Apartment,27,8,10,1,Furnished,5.6,4,Yes,115.03
+Bengaluru,1498,3,4.0,Apartment,21,7,16,1,Unfurnished,8.0,2,Yes,170.53
+Hyderabad,1630,3,4.0,Apartment,12,19,29,1,Furnished,6.9,7,No,207.34
+Bengaluru,1014,1,1.0,Independent House,12,7,9,1,Semi-furnished,8.1,9,No,129.71
+Mumbai,1465,2,2.0,Apartment,25,0,15,1,Semi-furnished,5.0,0,Yes,220.35
+Hyderabad,1764,3,3.0,Villa,30,18,20,1,Unfurnished,7.4,8,Yes,168.04
+Hyderabad,1790,4,5.0,Independent House,4,5,16,1,Semi-furnished,2.3,10,Yes,244.07
+Bengaluru,2304,4,4.0,Apartment,30,19,32,0,Semi-furnished,0.8,10,No,196.35
+Bengaluru,2152,4,5.0,Independent House,29,16,24,1,Furnished,,7,No,267.35
+Chennai,899,2,2.0,Villa,3,18,26,1,Unfurnished,3.5,3,No,147.91
+Pune,2376,4,5.0,Apartment,3,17,19,0,Unfurnished,3.2,1,Yes,244.07
+Mumbai,1158,3,3.0,Apartment,25,3,7,1,Semi-furnished,3.9,10,No,219.18
+Chennai,2025,4,4.0,Apartment,30,13,26,1,Unfurnished,2.2,4,No,172.98
+Bengaluru,1487,5,5.0,Apartment,14,8,14,1,Semi-furnished,0.5,3,No,182.87
+Mumbai,1223,2,3.0,Apartment,23,13,14,1,Unfurnished,2.9,8,Yes,198.91
+Hyderabad,456,1,2.0,Independent House,35,15,26,1,Semi-furnished,1.1,7,Yes,123.44
+Hyderabad,1356,3,3.0,Apartment,11,10,21,1,Unfurnished,3.8,8,Yes,162.43
+Hyderabad,592,2,2.0,Apartment,8,6,7,1,Unfurnished,5.2,9,Yes,109.91
+Chennai,1982,3,3.0,Apartment,35,19,20,0,Semi-furnished,2.8,9,No,184.91
+Pune,2284,4,5.0,Independent House,10,13,15,2,Unfurnished,1.5,1,Yes,221.68
+Hyderabad,1012,2,2.0,Apartment,17,18,19,0,Unfurnished,4.1,1,Yes,125.19
+Pune,1616,2,2.0,Apartment,15,4,14,1,Unfurnished,18.7,2,No,137.62
+Hyderabad,1051,2,2.0,Apartment,18,17,19,1,Unfurnished,5.6,6,Yes,129.62
+Chennai,1104,2,2.0,Apartment,9,6,16,1,Semi-furnished,5.9,6,No,127.2
+Pune,1876,4,4.0,Apartment,24,9,12,1,,2.6,9,No,205.53
+Bengaluru,1429,2,2.0,Villa,24,18,33,1,Unfurnished,2.0,9,No,190.44
+Bengaluru,2407,3,4.0,Apartment,7,7,18,0,Semi-furnished,8.1,8,No,224.14
+Chennai,1185,1,1.0,Apartment,17,5,11,0,Semi-furnished,0.3,0,Yes,127.88
+Bengaluru,2000,3,2.0,Apartment,2,19,26,0,Semi-furnished,2.1,7,Yes,230.7
+Hyderabad,1504,2,2.0,Independent House,7,20,21,0,Unfurnished,11.3,9,No,156.7
+Hyderabad,1888,3,3.0,Apartment,35,6,7,1,Furnished,3.6,10,Yes,197.03
+Delhi,1204,1,2.0,Apartment,18,6,15,1,Unfurnished,0.9,3,Yes,169.77
+Delhi,1423,2,2.0,Apartment,22,4,5,1,Unfurnished,5.3,8,No,146.43
+Chennai,1386,2,2.0,Apartment,31,0,10,1,Furnished,2.8,4,Yes,170.08
+Bengaluru,990,1,1.0,Apartment,25,11,17,0,Semi-furnished,0.7,1,Yes,154.0
+Delhi,1814,4,4.0,Apartment,28,5,8,1,Semi-furnished,4.6,3,Yes,195.92
+Mumbai,1808,4,4.0,Apartment,25,17,26,1,Furnished,4.1,2,Yes,236.81
+Chennai,1776,3,3.0,Villa,17,3,12,2,Unfurnished,4.0,10,No,206.07
+Pune,2295,4,4.0,Apartment,22,13,25,1,Furnished,5.6,1,Yes,194.17
+Bengaluru,2247,4,4.0,Villa,10,10,13,0,Semi-furnished,1.4,1,Yes,276.37
+Hyderabad,1244,2,2.0,Apartment,32,12,21,1,Unfurnished,4.9,6,Yes,131.23
+Delhi,1655,3,3.0,Apartment,6,2,15,2,Unfurnished,4.3,6,No,225.29
+Pune,1107,1,2.0,Apartment,31,9,14,1,Unfurnished,8.0,6,Yes,108.34
+Hyderabad,1463,3,3.0,Apartment,31,13,26,1,Furnished,2.1,1,Yes,161.58
+Bengaluru,1120,1,2.0,Apartment,5,7,18,0,Unfurnished,8.9,5,No,156.81
+Pune,2341,4,4.0,Independent House,25,18,25,1,Unfurnished,6.8,10,Yes,223.96
+Hyderabad,1650,4,3.0,Apartment,35,11,25,2,Semi-furnished,3.5,0,No,164.13
+Mumbai,1330,2,2.0,Apartment,20,7,22,1,Semi-furnished,4.0,8,Yes,233.7
+Mumbai,2106,5,4.0,Apartment,12,0,4,1,Unfurnished,0.3,1,Yes,261.5
+Chennai,450,1,1.0,Apartment,31,3,18,1,Semi-furnished,3.9,2,Yes,62.5
+Bengaluru,450,1,1.0,Apartment,18,10,11,1,Semi-furnished,6.5,9,No,87.05
+Chennai,1888,3,3.0,Apartment,4,8,10,1,Furnished,3.1,3,Yes,207.64
+Pune,1483,3,3.0,Apartment,8,18,19,1,Unfurnished,8.0,5,Yes,174.11
+Chennai,1588,3,3.0,Apartment,24,16,22,1,Unfurnished,5.4,4,Yes,174.29
+Hyderabad,720,1,2.0,Apartment,16,3,18,1,Semi-furnished,13.5,6,Yes,105.59
+Bengaluru,1437,3,4.0,Apartment,7,12,22,1,Unfurnished,2.2,4,No,157.12
+Hyderabad,2552,6,6.0,Apartment,28,9,19,1,Semi-furnished,6.1,4,No,193.76
+Pune,1903,3,4.0,Apartment,4,2,4,2,Unfurnished,1.1,8,Yes,246.15
+Bengaluru,1543,3,3.0,Villa,7,13,21,1,Semi-furnished,3.3,6,Yes,231.05
+Hyderabad,1209,2,2.0,Villa,16,11,17,1,Furnished,5.6,6,Yes,186.62
+Hyderabad,1233,3,3.0,Apartment,1,1,9,1,Furnished,6.3,8,No,168.97
+Pune,450,1,1.0,Apartment,13,9,13,1,Furnished,2.9,4,Yes,88.48
+Hyderabad,1592,4,4.0,Independent House,32,15,19,1,Furnished,8.5,9,Yes,179.61
+Delhi,1915,5,6.0,Apartment,33,6,21,1,Semi-furnished,9.8,7,No,232.41
+Pune,583,1,1.0,Apartment,31,7,16,1,Unfurnished,2.3,9,No,100.04
+Bengaluru,1086,1,2.0,Apartment,11,2,9,1,Furnished,3.4,5,Yes,147.58
+Pune,813,1,2.0,Apartment,2,4,6,1,Furnished,3.2,6,Yes,122.06
+Hyderabad,919,3,3.0,Villa,29,20,32,0,Furnished,2.6,1,No,146.39
+Delhi,1479,3,3.0,Independent House,13,13,21,1,Semi-furnished,9.4,1,No,188.72
+Pune,450,1,2.0,Villa,26,3,9,1,Unfurnished,9.3,1,Yes,134.09
+Mumbai,1788,4,5.0,Independent House,4,10,21,1,Furnished,3.2,6,Yes,282.32
+Hyderabad,1865,4,3.0,Apartment,24,4,6,1,Furnished,6.0,3,Yes,172.32
+Pune,1312,3,3.0,Independent House,21,9,17,1,Semi-furnished,7.9,3,Yes,160.05
+Pune,450,1,1.0,Apartment,33,3,16,1,Furnished,4.7,6,Yes,95.65
+Delhi,902,3,3.0,Apartment,3,12,19,1,Semi-furnished,3.1,4,No,149.77
+Pune,2128,4,4.0,Apartment,14,11,12,1,Furnished,2.1,1,Yes,219.91
+Pune,450,1,1.0,Apartment,35,13,17,1,Unfurnished,,6,Yes,98.91
+Bengaluru,1259,2,2.0,Apartment,14,9,10,1,Furnished,1.2,6,No,169.26
+Bengaluru,801,1,1.0,Apartment,23,6,14,1,Unfurnished,3.1,1,Yes,106.98
+Pune,1893,5,5.0,Apartment,5,5,11,1,Unfurnished,2.7,2,Yes,194.71
+Bengaluru,1079,2,2.0,Apartment,26,4,6,1,Unfurnished,1.2,2,No,108.24
+Hyderabad,1672,4,4.0,Apartment,9,9,20,1,Semi-furnished,3.6,7,Yes,194.45
+Mumbai,1761,3,3.0,Apartment,20,9,12,1,Unfurnished,3.4,2,No,232.55
+Delhi,2460,4,4.0,Apartment,31,14,20,0,Furnished,1.8,0,Yes,232.33
+Hyderabad,1338,2,1.0,Apartment,23,1,16,1,Semi-furnished,9.1,2,Yes,165.98
+Pune,1657,4,4.0,Villa,17,5,6,1,Furnished,6.5,5,No,215.25
+Hyderabad,633,2,2.0,Apartment,6,17,21,1,Unfurnished,4.0,8,Yes,103.97
+Chennai,2105,3,3.0,Apartment,12,19,24,1,Unfurnished,7.1,0,Yes,165.95
+Bengaluru,1032,2,1.0,Apartment,30,19,27,2,Semi-furnished,8.3,9,Yes,132.29
+Chennai,1142,3,3.0,Independent House,7,6,10,1,Semi-furnished,9.4,3,Yes,177.27
+Chennai,1438,2,2.0,Apartment,23,2,17,1,Semi-furnished,2.2,3,Yes,161.38
+Mumbai,590,1,1.0,Apartment,17,4,5,2,Semi-furnished,7.1,0,No,177.17
+Hyderabad,1576,4,5.0,Apartment,11,2,17,1,Furnished,3.4,3,No,181.26
+Delhi,1982,4,4.0,Independent House,25,20,29,1,Semi-furnished,4.5,5,Yes,235.65
+Hyderabad,1611,3,3.0,Villa,13,18,19,0,Furnished,2.3,6,Yes,200.34
+Hyderabad,576,1,1.0,Apartment,10,17,19,1,Semi-furnished,3.9,8,Yes,127.44
+Pune,1382,3,3.0,Apartment,19,15,17,1,Semi-furnished,7.2,5,Yes,156.98
+Bengaluru,1858,3,2.0,Apartment,27,7,12,0,Unfurnished,11.0,1,Yes,167.25
+Mumbai,450,2,2.0,Apartment,31,9,14,1,Unfurnished,,4,No,167.36
+Mumbai,859,2,2.0,Independent House,22,17,27,1,Unfurnished,1.8,8,Yes,202.26
+Bengaluru,1932,4,4.0,Villa,23,17,22,1,Semi-furnished,12.1,7,Yes,249.78
+Delhi,1599,3,3.0,Villa,28,10,21,1,Semi-furnished,2.2,6,No,195.98
+Bengaluru,1677,3,3.0,Independent House,9,17,22,0,Unfurnished,0.8,5,Yes,246.15
+Pune,2473,5,6.0,Apartment,9,7,11,2,Semi-furnished,2.5,5,Yes,240.61
+Bengaluru,1708,2,2.0,Villa,17,8,13,1,Unfurnished,0.4,10,No,223.43
+Delhi,1812,2,2.0,Apartment,22,17,22,2,Unfurnished,8.0,6,No,206.84
+Hyderabad,2941,6,6.0,Apartment,23,7,20,1,Furnished,2.0,6,Yes,264.49
+Hyderabad,1332,3,2.0,Independent House,5,15,19,0,Unfurnished,1.4,3,Yes,188.02
+Bengaluru,1011,2,2.0,Apartment,28,9,14,1,Unfurnished,4.2,5,Yes,148.62
+Delhi,1685,3,3.0,Independent House,13,6,21,1,Semi-furnished,11.0,7,No,197.99
+Delhi,1691,3,3.0,Villa,31,4,14,0,Unfurnished,5.4,9,Yes,209.33
+Mumbai,1160,3,3.0,Independent House,26,12,15,2,Semi-furnished,1.2,8,No,222.65
+Delhi,882,2,3.0,Independent House,35,10,24,1,Furnished,14.8,7,No,144.22
+Delhi,2720,5,5.0,Apartment,22,7,10,1,Semi-furnished,5.0,8,No,285.2
+Pune,1630,3,3.0,Apartment,18,15,18,1,Semi-furnished,7.5,0,Yes,177.11
+Bengaluru,1047,3,3.0,Independent House,6,0,7,1,Unfurnished,1.0,2,Yes,168.05
+Mumbai,1954,2,2.0,Apartment,14,1,12,1,Semi-furnished,13.2,2,Yes,245.23
+Chennai,1390,3,3.0,Villa,30,20,23,2,Unfurnished,2.9,7,Yes,154.56
+Bengaluru,1311,1,1.0,Apartment,13,13,25,1,Unfurnished,0.9,8,Yes,159.16
+Hyderabad,1759,3,3.0,Apartment,1,11,14,0,Furnished,4.6,1,No,191.38
+Mumbai,739,1,1.0,Apartment,8,0,12,0,Semi-furnished,7.5,2,Yes,187.74
+Bengaluru,1644,2,1.0,Independent House,21,12,14,1,Semi-furnished,6.0,5,Yes,193.27
+Delhi,2502,5,5.0,Independent House,22,9,16,2,Unfurnished,5.9,10,Yes,294.39
+Bengaluru,1706,3,3.0,Villa,35,12,22,2,Furnished,5.6,0,No,212.99
+Hyderabad,1243,1,1.0,Apartment,33,0,4,1,Unfurnished,4.3,9,Yes,125.03
+Mumbai,1171,3,3.0,Apartment,19,11,21,2,Unfurnished,1.0,2,No,200.99
+Hyderabad,1224,3,3.0,Apartment,19,12,23,1,Furnished,3.3,2,No,156.29
+Hyderabad,1310,3,3.0,Apartment,28,6,16,1,Semi-furnished,3.0,6,Yes,148.72
+Pune,1242,3,4.0,Apartment,1,1,7,1,Furnished,9.4,8,No,182.44
+Mumbai,1954,4,,Apartment,21,20,32,0,Unfurnished,8.0,9,Yes,240.7
+Hyderabad,497,2,2.0,Apartment,17,14,25,1,Semi-furnished,2.7,0,Yes,112.81
+Bengaluru,1924,5,5.0,Apartment,28,13,18,1,Furnished,6.7,0,Yes,215.46
+Mumbai,1241,3,3.0,Apartment,28,16,28,1,Semi-furnished,3.7,5,Yes,208.21
+Delhi,1657,2,2.0,Independent House,23,14,28,2,Semi-furnished,0.8,6,No,202.12
+Pune,830,2,2.0,Apartment,23,2,15,2,Unfurnished,0.3,2,No,109.29
+Hyderabad,2181,4,,Apartment,24,9,20,1,Semi-furnished,6.2,7,Yes,221.44
+Hyderabad,2135,3,3.0,Independent House,20,18,30,1,Furnished,1.6,2,Yes,216.99
+Hyderabad,1978,4,4.0,Independent House,8,6,19,1,Semi-furnished,1.6,10,Yes,216.09
+Hyderabad,617,3,3.0,Independent House,10,20,25,0,Furnished,2.2,1,Yes,159.81
+Chennai,1906,4,4.0,Apartment,26,1,12,1,Semi-furnished,6.3,7,No,181.13
+Hyderabad,1673,4,5.0,Apartment,22,6,9,1,Semi-furnished,8.1,5,Yes,193.91
+Pune,567,1,1.0,Villa,8,7,13,1,Unfurnished,8.0,1,No,128.87
+Chennai,1437,3,3.0,Apartment,31,12,27,1,Semi-furnished,0.7,6,Yes,188.0
+Pune,1650,3,2.0,Apartment,35,3,8,0,Furnished,2.1,1,No,166.54
+Hyderabad,1756,3,3.0,Villa,22,4,17,1,Semi-furnished,1.8,5,Yes,201.27
+Mumbai,1547,2,1.0,Apartment,8,13,20,2,Unfurnished,6.3,6,Yes,238.77
+Chennai,1610,4,4.0,Independent House,33,5,9,0,Semi-furnished,2.2,0,No,152.22
+Chennai,2260,5,5.0,Independent House,8,18,20,1,,3.5,2,Yes,230.32
+Hyderabad,2124,3,4.0,Apartment,15,18,27,1,Furnished,6.7,3,Yes,192.79
+Hyderabad,450,1,1.0,Independent House,30,6,13,1,Unfurnished,4.1,10,No,94.13
+Delhi,1275,2,2.0,Apartment,18,11,19,1,Unfurnished,5.0,2,Yes,176.96
+Bengaluru,1359,3,3.0,Independent House,8,6,7,0,Unfurnished,3.4,10,Yes,190.51
+Bengaluru,486,1,1.0,Villa,2,7,12,1,Unfurnished,7.6,5,Yes,129.55
+Pune,1502,3,3.0,Independent House,12,14,15,1,Furnished,8.1,10,Yes,172.37
+Chennai,2137,4,4.0,Apartment,24,6,11,1,Semi-furnished,5.6,9,No,224.46
+Delhi,852,3,3.0,Independent House,25,3,17,1,Semi-furnished,8.1,3,No,154.8
+Bengaluru,1635,3,2.0,Villa,8,5,8,1,Unfurnished,18.0,6,Yes,189.74
+Delhi,946,2,1.0,Apartment,5,19,30,1,Semi-furnished,6.6,7,Yes,177.9
+Hyderabad,1080,1,2.0,Apartment,25,5,6,1,Furnished,3.8,0,Yes,162.18
+Pune,2263,6,6.0,Apartment,5,7,16,1,Semi-furnished,5.1,7,Yes,246.09
+Chennai,1152,2,1.0,Independent House,2,13,27,0,Unfurnished,8.6,5,No,103.0
+Hyderabad,1704,4,5.0,Apartment,17,2,8,1,Unfurnished,2.9,0,Yes,215.47
+Hyderabad,450,1,1.0,Apartment,20,5,8,1,Furnished,2.7,9,No,77.71
+Bengaluru,2474,4,4.0,Villa,8,3,12,0,Furnished,5.0,2,No,260.09
+Delhi,1781,4,4.0,Villa,7,19,24,0,Unfurnished,3.8,9,No,230.82
+Pune,1350,3,4.0,Villa,8,19,33,1,Semi-furnished,1.8,2,Yes,189.57
+Delhi,1767,2,2.0,Apartment,12,15,28,1,Unfurnished,4.5,5,Yes,210.74
+Mumbai,675,2,2.0,Apartment,0,5,15,1,Semi-furnished,9.8,4,No,147.81
+Pune,2100,3,4.0,Apartment,0,12,22,2,Unfurnished,5.5,9,Yes,218.31
+Mumbai,1272,3,2.0,Apartment,13,13,23,2,Semi-furnished,1.5,10,Yes,250.6
+Hyderabad,1338,2,3.0,Independent House,0,18,30,1,Furnished,6.1,8,No,174.47
+Hyderabad,1180,2,3.0,Apartment,11,3,10,1,Unfurnished,3.2,9,No,127.26
+Mumbai,1131,3,4.0,Apartment,20,15,30,1,Semi-furnished,14.3,8,Yes,203.96
+Mumbai,1832,3,3.0,Apartment,1,4,10,1,Unfurnished,5.8,3,No,238.4
+Hyderabad,1591,2,1.0,Apartment,22,11,12,1,Unfurnished,2.5,10,Yes,161.65
+Pune,1808,3,3.0,Independent House,22,18,29,1,Unfurnished,6.5,5,No,165.13
+Chennai,1445,3,3.0,Independent House,20,1,11,0,Unfurnished,4.7,3,Yes,165.09
+Mumbai,1732,2,2.0,Apartment,22,3,18,1,Furnished,9.2,2,Yes,237.16
+Chennai,1220,1,2.0,Apartment,29,17,23,0,Unfurnished,2.7,7,Yes,115.88
+Bengaluru,2676,5,5.0,Apartment,2,0,7,0,Furnished,5.8,3,No,242.43
+Bengaluru,588,1,1.0,Apartment,6,14,23,2,Unfurnished,1.0,7,No,129.1
+Bengaluru,2144,4,4.0,Villa,11,10,16,0,Semi-furnished,4.3,0,Yes,232.72
+Chennai,2202,3,2.0,Apartment,24,7,19,1,Semi-furnished,1.5,6,Yes,202.64
+Mumbai,981,1,1.0,Apartment,31,18,25,2,Furnished,4.6,7,Yes,215.87
+Pune,2676,5,4.0,Independent House,33,17,29,1,Unfurnished,5.3,5,Yes,238.45
+Bengaluru,1998,4,5.0,Apartment,20,6,13,1,Unfurnished,5.6,7,No,184.66
+Hyderabad,1984,3,3.0,Apartment,14,0,4,1,Semi-furnished,2.7,10,Yes,211.5
+Mumbai,1465,4,4.0,Apartment,14,2,17,1,Semi-furnished,4.4,9,No,229.93
+Mumbai,1331,2,2.0,Apartment,2,2,10,1,Semi-furnished,8.5,4,No,209.73
+Hyderabad,1335,2,2.0,Apartment,16,20,31,1,Unfurnished,11.8,9,Yes,160.21
+Hyderabad,1665,4,5.0,Independent House,18,12,21,1,Unfurnished,4.5,10,Yes,211.77
+Pune,2221,4,5.0,Villa,7,14,20,1,Furnished,8.6,1,No,240.71
+Hyderabad,1550,2,2.0,Apartment,27,4,19,2,Semi-furnished,2.0,3,No,154.15
+Mumbai,949,2,3.0,Apartment,29,17,23,1,Semi-furnished,3.0,8,No,218.23
+Bengaluru,1903,4,4.0,Apartment,10,15,30,1,Unfurnished,4.9,5,Yes,228.09
+Hyderabad,1957,5,5.0,Apartment,32,15,22,1,Unfurnished,3.8,1,Yes,200.98
+Delhi,1810,3,4.0,Apartment,3,9,10,1,Furnished,3.5,5,No,226.26
+Hyderabad,1860,3,3.0,Apartment,32,14,15,1,Semi-furnished,8.0,4,Yes,162.62
+Bengaluru,1301,2,2.0,Apartment,27,11,26,1,Unfurnished,1.7,8,No,168.38
+Hyderabad,939,1,1.0,Villa,8,8,16,2,Furnished,1.9,5,No,169.28
+Hyderabad,972,2,2.0,Independent House,23,12,18,1,Semi-furnished,1.3,1,Yes,136.13
+Hyderabad,550,1,1.0,Apartment,11,6,19,1,Unfurnished,5.0,0,Yes,96.45
+Hyderabad,1580,4,4.0,Independent House,28,20,30,1,Unfurnished,3.2,3,Yes,169.59
+Hyderabad,1404,3,3.0,Apartment,5,15,25,1,Semi-furnished,7.5,1,No,175.7
+Hyderabad,1208,2,2.0,Independent House,8,15,26,1,Unfurnished,4.7,9,Yes,180.55
+Pune,450,1,2.0,Apartment,11,15,18,1,Semi-furnished,2.6,2,Yes,109.4
+Chennai,764,2,2.0,Apartment,7,9,11,1,Semi-furnished,2.3,6,No,121.48
+Bengaluru,2066,3,4.0,Apartment,11,19,30,1,Unfurnished,0.3,1,No,199.96
+Bengaluru,1084,2,2.0,Apartment,21,4,5,1,Furnished,3.6,4,Yes,123.51
+Pune,1648,3,3.0,Apartment,22,11,22,0,Unfurnished,1.5,10,No,147.98
+Mumbai,685,1,1.0,Apartment,19,1,3,1,Unfurnished,8.2,7,Yes,154.55
+Mumbai,2241,3,4.0,Apartment,6,6,10,2,Semi-furnished,3.1,3,No,263.19
+Hyderabad,1371,4,3.0,Apartment,7,12,23,1,Semi-furnished,1.1,8,No,180.54
+Hyderabad,1610,3,4.0,Apartment,33,10,20,2,Semi-furnished,9.3,5,Yes,176.97
+Hyderabad,2729,6,6.0,Apartment,9,19,31,1,Semi-furnished,3.7,2,Yes,260.54
+Bengaluru,2284,4,4.0,Apartment,3,12,22,1,Furnished,6.1,10,Yes,271.28
+Pune,1281,3,3.0,Apartment,16,8,9,1,Semi-furnished,2.7,10,No,146.69
+Bengaluru,1124,4,3.0,Apartment,0,8,21,1,Furnished,9.5,6,No,167.6
+Hyderabad,1271,2,2.0,Apartment,12,12,16,1,Unfurnished,2.1,0,Yes,148.98
+Bengaluru,1730,2,2.0,Independent House,30,16,19,1,Unfurnished,3.2,4,No,196.06
+Pune,1392,3,3.0,Apartment,9,5,19,2,Semi-furnished,0.8,5,Yes,176.12
+Hyderabad,1233,2,2.0,Apartment,25,12,15,1,Unfurnished,9.3,10,No,136.44
+Mumbai,2257,4,4.0,Apartment,17,12,21,0,Semi-furnished,2.4,8,No,252.06
+Hyderabad,1387,2,1.0,Apartment,12,0,8,1,Unfurnished,5.1,2,Yes,136.42
+Delhi,2715,5,4.0,Apartment,23,19,31,1,Unfurnished,5.6,5,Yes,280.63
+Hyderabad,1500,2,2.0,Apartment,21,11,12,1,Unfurnished,8.3,1,No,112.3
+Mumbai,2432,4,4.0,Independent House,11,5,7,1,Unfurnished,4.8,5,No,309.04
+Delhi,1647,3,3.0,Apartment,8,13,20,1,Unfurnished,3.8,5,Yes,215.76
+Delhi,1980,3,3.0,Apartment,33,14,22,1,Semi-furnished,7.8,5,No,190.61
+Mumbai,1051,1,2.0,Apartment,6,19,31,1,Semi-furnished,5.5,4,Yes,195.68
+Mumbai,980,2,2.0,Apartment,34,0,10,1,Unfurnished,3.4,4,Yes,203.23
+Chennai,1703,2,1.0,Independent House,16,8,11,1,Unfurnished,9.6,8,No,185.58
+Mumbai,1994,3,4.0,Independent House,35,3,18,1,Furnished,5.8,5,Yes,259.13
+Hyderabad,1472,3,3.0,Apartment,12,12,19,2,Unfurnished,1.4,0,No,163.93
+Pune,742,1,,Independent House,20,10,25,1,Semi-furnished,10.7,8,No,105.86
+Pune,702,1,2.0,Apartment,22,9,24,2,Semi-furnished,2.6,6,Yes,120.46
+Mumbai,665,1,2.0,Apartment,12,20,21,0,Semi-furnished,8.3,7,Yes,170.2
+Pune,478,1,1.0,Independent House,7,11,19,1,Furnished,1.1,7,Yes,132.13
+Bengaluru,1510,3,2.0,Independent House,18,8,15,1,Semi-furnished,7.7,1,Yes,207.64
+Chennai,2069,5,5.0,Apartment,23,1,9,1,Furnished,1.5,10,No,205.33
+Bengaluru,1443,2,3.0,Villa,9,6,11,1,Furnished,4.7,10,Yes,204.64
+Hyderabad,450,1,2.0,Apartment,27,18,27,1,Unfurnished,5.7,1,No,61.92
+Pune,1345,2,1.0,Apartment,22,9,17,1,Unfurnished,3.4,2,Yes,143.09
+Bengaluru,1360,3,3.0,Apartment,5,19,22,2,Unfurnished,4.2,2,Yes,170.32
+Hyderabad,2603,6,6.0,Apartment,33,11,16,1,Unfurnished,1.8,10,No,237.65
+Bengaluru,649,2,1.0,Apartment,1,11,14,0,Semi-furnished,7.2,10,Yes,117.84
+Bengaluru,1235,1,1.0,Apartment,23,9,22,1,Unfurnished,4.9,2,No,143.95
+Bengaluru,2388,5,5.0,Apartment,15,11,22,1,Unfurnished,2.0,6,No,220.1
+Bengaluru,1697,4,4.0,Independent House,23,1,7,0,Unfurnished,5.0,2,No,182.93
+Chennai,1760,3,2.0,Apartment,27,1,7,1,Semi-furnished,,0,Yes,154.8
+Bengaluru,1513,3,3.0,Independent House,24,9,11,1,Semi-furnished,4.3,2,Yes,209.58
+Delhi,1631,2,2.0,Independent House,23,12,17,0,Furnished,0.3,0,No,201.71
+Delhi,1878,2,2.0,Independent House,30,11,25,1,Unfurnished,3.1,9,Yes,244.01
+Pune,1005,2,1.0,Independent House,25,9,10,1,Unfurnished,7.1,8,No,135.76
+Bengaluru,1933,2,3.0,Independent House,29,6,9,1,Furnished,5.9,2,No,215.44
+Pune,695,1,1.0,Apartment,14,14,27,1,Semi-furnished,5.8,6,Yes,114.33
+Mumbai,1631,4,4.0,Independent House,7,12,20,1,Semi-furnished,4.9,2,No,257.46
+Chennai,1548,1,1.0,Villa,8,0,1,2,Semi-furnished,7.7,6,No,197.65
+Mumbai,1111,1,1.0,Apartment,22,9,17,1,Unfurnished,2.6,9,Yes,210.63
+Pune,1438,2,2.0,Apartment,19,14,26,0,Furnished,2.2,9,No,169.34
+Chennai,1108,2,1.0,Villa,2,16,22,1,Semi-furnished,12.5,9,No,160.77
+Bengaluru,861,1,1.0,Apartment,7,6,12,1,Semi-furnished,2.4,2,Yes,138.32
+Chennai,1256,3,,Apartment,34,19,29,1,Semi-furnished,1.3,2,No,149.76
+Hyderabad,843,2,2.0,Apartment,26,13,22,1,Unfurnished,,1,Yes,134.65
+Chennai,1628,3,2.0,Apartment,27,9,23,2,Unfurnished,4.4,1,Yes,146.88
+Mumbai,817,2,2.0,Apartment,7,13,17,2,Semi-furnished,7.7,6,No,179.77
+Hyderabad,1842,4,4.0,Apartment,2,18,23,1,Semi-furnished,3.1,7,No,193.99
+Chennai,800,1,1.0,Villa,10,4,7,1,Unfurnished,3.1,9,Yes,160.15
+Hyderabad,1139,3,3.0,Apartment,30,3,13,1,Unfurnished,4.1,0,No,107.97
+Chennai,1106,1,1.0,Apartment,18,9,18,1,Furnished,2.7,2,Yes,145.92
+Hyderabad,2179,5,5.0,Independent House,28,1,7,1,Unfurnished,1.1,8,Yes,231.47
+Delhi,1632,4,4.0,Independent House,17,17,28,0,Unfurnished,1.4,7,Yes,214.82
+Hyderabad,1334,3,4.0,Apartment,17,20,26,0,Semi-furnished,9.1,4,No,172.75
+Delhi,1724,3,4.0,Apartment,21,12,15,0,Semi-furnished,6.7,1,Yes,177.89
+Mumbai,450,1,2.0,Apartment,34,20,29,0,Semi-furnished,4.0,5,Yes,176.88
+Pune,1426,1,1.0,Independent House,15,1,8,1,Furnished,5.9,1,No,159.01
+Mumbai,2549,5,4.0,Apartment,21,13,20,2,Unfurnished,6.8,5,Yes,263.15
+Mumbai,1523,3,3.0,Apartment,33,9,16,1,Furnished,2.5,9,Yes,255.78
+Delhi,1487,3,3.0,Independent House,13,5,19,1,Furnished,1.7,2,Yes,227.54
+Bengaluru,1751,4,3.0,Apartment,30,6,10,1,Semi-furnished,8.5,1,No,164.44
+Pune,1943,3,2.0,Apartment,19,11,16,1,Semi-furnished,0.5,8,No,177.28
+Hyderabad,450,1,1.0,Independent House,31,13,22,1,Unfurnished,6.0,0,No,62.68
+Chennai,525,1,1.0,Independent House,16,3,4,2,Semi-furnished,4.7,10,Yes,153.84
+Hyderabad,1566,3,3.0,Apartment,22,12,15,1,Unfurnished,8.0,8,Yes,154.6
+Pune,1057,2,2.0,Apartment,11,19,28,1,Unfurnished,6.1,4,No,113.03
+Pune,2172,4,4.0,Apartment,22,0,8,2,Furnished,5.9,3,Yes,211.83
+Pune,1277,3,4.0,Apartment,11,18,28,1,Unfurnished,1.9,4,Yes,139.87
+Pune,450,1,1.0,Apartment,21,12,14,1,Semi-furnished,7.0,4,Yes,80.11
+Mumbai,753,1,1.0,Independent House,28,7,20,2,Unfurnished,5.5,9,Yes,198.67
+Mumbai,450,2,2.0,Apartment,15,15,23,1,Unfurnished,2.1,8,Yes,180.23
+Pune,1321,1,1.0,Apartment,15,12,15,1,Unfurnished,4.7,2,No,127.89
+Pune,1346,3,3.0,Apartment,11,16,21,0,Unfurnished,1.6,1,Yes,157.6
+Delhi,1217,2,2.0,Independent House,26,1,5,0,Semi-furnished,3.6,5,No,161.95
+Hyderabad,2043,3,3.0,Apartment,21,1,8,1,Furnished,15.8,7,Yes,189.53
+Hyderabad,2109,3,3.0,Apartment,18,13,21,0,Semi-furnished,1.8,7,No,189.91
+Hyderabad,1356,2,2.0,Apartment,0,6,13,2,Furnished,1.1,3,Yes,171.19
+Chennai,450,2,3.0,Apartment,3,5,12,0,Semi-furnished,1.5,5,No,96.48
+Bengaluru,1790,2,1.0,Villa,0,8,22,1,Semi-furnished,3.6,1,Yes,216.25
+Mumbai,1755,2,2.0,Independent House,30,15,30,1,Unfurnished,6.4,5,No,244.03
+Chennai,1620,2,2.0,Apartment,30,3,11,2,Unfurnished,4.2,7,Yes,165.7
+Bengaluru,1990,5,5.0,Apartment,2,20,35,1,Furnished,1.2,3,Yes,227.92
+Delhi,809,1,1.0,Independent House,1,8,21,0,Semi-furnished,6.4,3,No,138.86
+Mumbai,2555,5,4.0,Apartment,28,3,16,0,Unfurnished,0.7,5,No,274.57
+Bengaluru,922,1,1.0,Villa,18,1,5,1,Semi-furnished,1.4,9,No,194.32
+Bengaluru,1862,3,3.0,Apartment,11,18,25,2,Unfurnished,2.6,6,No,188.38
+Bengaluru,522,1,1.0,Apartment,22,2,8,2,Semi-furnished,8.3,10,No,105.61
+Hyderabad,938,3,3.0,Apartment,8,8,10,1,Unfurnished,4.3,0,Yes,137.19
+Hyderabad,2284,5,6.0,Apartment,7,14,16,1,Furnished,4.5,9,Yes,245.77
+Delhi,1307,2,2.0,Apartment,13,10,20,0,Unfurnished,1.3,0,Yes,166.73
+Bengaluru,1912,4,5.0,Independent House,32,5,12,1,Unfurnished,2.8,3,No,213.76
+Bengaluru,1580,2,2.0,Apartment,27,2,15,1,Semi-furnished,7.5,4,Yes,172.29
+Chennai,1392,1,1.0,Apartment,6,14,25,1,Unfurnished,5.2,2,Yes,159.92
+Pune,2200,5,5.0,Independent House,20,10,12,1,Furnished,6.5,10,Yes,245.78
+Delhi,1320,3,4.0,Independent House,31,1,14,2,Semi-furnished,4.0,9,Yes,208.82
+Mumbai,471,2,2.0,Apartment,34,3,11,0,Unfurnished,7.6,6,Yes,166.7
+Pune,1008,2,2.0,Apartment,27,11,20,1,Unfurnished,1.3,4,Yes,145.38
+Bengaluru,1753,3,3.0,Apartment,4,3,18,1,Furnished,3.5,8,Yes,245.89
+Delhi,1668,4,4.0,Apartment,8,8,18,0,Semi-furnished,5.8,7,No,225.01
+Chennai,588,1,1.0,Independent House,7,2,3,0,Furnished,0.9,5,Yes,117.38
+Delhi,1052,2,2.0,Apartment,5,16,19,1,Unfurnished,0.2,9,Yes,195.04
+Hyderabad,1130,1,1.0,Apartment,6,13,20,0,Furnished,12.5,2,Yes,148.87
+Mumbai,1249,2,3.0,Independent House,11,16,17,1,Semi-furnished,4.4,3,Yes,257.77
+Chennai,693,2,2.0,Apartment,19,1,4,2,Semi-furnished,0.8,0,Yes,97.75
+Hyderabad,1104,1,2.0,Apartment,14,7,19,2,Unfurnished,4.3,1,Yes,143.34
+Pune,1049,2,2.0,Apartment,15,5,8,1,Unfurnished,1.4,2,Yes,123.65
+Chennai,1874,4,4.0,Villa,8,13,16,1,Furnished,1.9,6,No,235.41
+Hyderabad,1895,4,3.0,Independent House,5,17,25,0,Furnished,8.5,9,Yes,220.34
+Pune,1370,3,4.0,Apartment,35,4,6,1,Unfurnished,2.7,6,Yes,153.41
+Mumbai,1234,2,2.0,Independent House,21,16,20,2,Furnished,2.6,4,Yes,212.19
+Bengaluru,1527,2,2.0,Apartment,8,12,27,2,Unfurnished,1.4,2,Yes,194.28
+Pune,1001,1,1.0,Apartment,29,17,27,1,Unfurnished,3.1,1,Yes,118.37
+Pune,819,2,2.0,Apartment,29,1,16,1,Unfurnished,4.6,6,Yes,112.29
+Bengaluru,933,1,1.0,Apartment,34,20,26,1,Unfurnished,2.7,1,Yes,149.81
+Delhi,1101,2,2.0,Apartment,5,9,19,1,Unfurnished,14.6,8,Yes,160.21
+Mumbai,810,1,2.0,Villa,23,5,9,2,Unfurnished,1.7,4,No,203.59
+Hyderabad,1539,4,4.0,Apartment,35,3,9,1,Unfurnished,1.7,3,Yes,160.79
+Delhi,1851,4,4.0,Independent House,29,20,23,1,Semi-furnished,3.0,0,Yes,226.38
+Mumbai,577,2,2.0,Apartment,8,18,31,1,Furnished,13.5,2,Yes,207.22
+Bengaluru,1464,3,4.0,Apartment,32,2,5,0,Semi-furnished,6.6,0,Yes,157.02
+Mumbai,1329,3,4.0,Apartment,15,9,13,1,Unfurnished,2.6,7,No,209.66
+Hyderabad,1638,3,3.0,Apartment,17,15,22,1,Semi-furnished,2.6,5,Yes,209.79
+Delhi,1443,3,4.0,Apartment,20,12,19,0,Unfurnished,1.6,8,Yes,189.32
+Chennai,651,1,1.0,Apartment,27,3,8,1,Semi-furnished,3.0,6,No,69.98
+Chennai,756,3,4.0,Villa,4,7,13,1,Semi-furnished,3.4,10,Yes,160.25
+Hyderabad,1466,3,4.0,Independent House,19,7,12,0,Unfurnished,6.4,8,Yes,157.92
+Delhi,2016,3,3.0,Apartment,29,6,20,0,Unfurnished,5.5,1,No,167.51
+Hyderabad,450,1,1.0,Apartment,19,20,29,1,Furnished,2.9,1,No,93.88
+Bengaluru,1640,2,2.0,Apartment,9,4,18,0,Furnished,10.4,9,Yes,187.61
+Hyderabad,2104,5,4.0,Villa,2,14,29,1,Semi-furnished,2.3,2,No,262.1
+Mumbai,1366,2,2.0,Apartment,19,19,29,1,Furnished,1.1,8,Yes,242.48
+Hyderabad,1753,4,4.0,Apartment,25,16,29,1,Furnished,4.7,6,No,193.83
+Delhi,1063,3,3.0,Apartment,19,16,18,2,Unfurnished,8.1,7,Yes,157.6
+Chennai,1384,3,4.0,Apartment,35,3,18,1,Semi-furnished,3.9,2,No,145.92
+Hyderabad,558,1,1.0,Apartment,21,2,10,1,Unfurnished,1.3,3,Yes,119.02
+Hyderabad,450,1,1.0,Apartment,18,16,27,1,Semi-furnished,4.5,6,Yes,111.5
+Hyderabad,1969,4,4.0,Apartment,1,15,19,1,Unfurnished,4.9,0,Yes,211.08
+Chennai,908,1,1.0,Apartment,20,15,17,1,Furnished,5.3,3,No,96.79
+Mumbai,1199,2,2.0,Apartment,6,8,22,1,Semi-furnished,4.5,5,No,224.33
+Hyderabad,687,2,1.0,Apartment,26,10,17,1,Unfurnished,8.8,2,No,116.2
+Mumbai,675,1,1.0,Villa,5,0,3,1,Unfurnished,1.6,3,No,201.46
+Hyderabad,1354,2,2.0,Apartment,32,6,16,1,Semi-furnished,0.2,10,Yes,149.02
+Mumbai,1049,2,2.0,Independent House,10,11,12,2,Semi-furnished,0.7,3,No,213.87
+Delhi,1658,4,4.0,Apartment,15,2,9,0,Furnished,1.3,9,Yes,214.96
+Mumbai,1699,4,4.0,Independent House,5,2,13,2,Unfurnished,7.2,10,No,255.07
+Chennai,1626,3,3.0,Villa,7,0,11,1,Semi-furnished,3.1,7,No,209.29
+Mumbai,1581,3,3.0,Apartment,33,4,11,1,Semi-furnished,10.9,1,Yes,213.78
+Hyderabad,2318,5,5.0,Villa,10,20,26,1,Unfurnished,1.5,2,Yes,273.42
+Hyderabad,863,1,1.0,Apartment,18,14,27,1,Semi-furnished,10.8,10,No,123.14
+Hyderabad,1420,2,2.0,Independent House,35,19,22,1,Unfurnished,1.9,0,No,135.22
+Pune,2073,4,5.0,Apartment,22,5,7,1,Unfurnished,3.4,5,No,183.85
+Mumbai,2145,5,5.0,Apartment,1,12,15,1,Unfurnished,0.8,6,Yes,283.93
+Chennai,668,1,1.0,Apartment,12,18,31,1,Furnished,9.9,9,Yes,116.24
+Mumbai,1278,2,1.0,Villa,13,7,15,1,Unfurnished,3.8,9,No,260.45
+Hyderabad,2197,4,4.0,Villa,9,13,14,1,Unfurnished,15.0,3,No,250.65
+Chennai,1729,4,3.0,Apartment,8,14,17,1,,8.4,5,Yes,196.55
+Hyderabad,1557,1,1.0,Villa,18,17,18,1,Furnished,3.4,6,No,195.14
+Bengaluru,1330,3,4.0,Independent House,13,20,33,1,Semi-furnished,2.2,10,No,175.31
+Chennai,1239,1,1.0,Apartment,10,12,19,1,Unfurnished,7.4,6,No,133.72
+Delhi,1609,2,2.0,Apartment,14,12,14,1,Semi-furnished,4.1,1,Yes,184.72
+Chennai,1311,2,2.0,Apartment,12,18,22,1,Unfurnished,2.1,10,No,174.82
+Hyderabad,1427,2,2.0,Apartment,8,14,24,1,Semi-furnished,4.3,5,No,140.45
+Chennai,1493,2,2.0,Apartment,16,7,16,1,Unfurnished,0.5,1,Yes,158.67
+Hyderabad,1077,2,2.0,Villa,33,13,26,1,Unfurnished,5.3,2,Yes,138.3
+Delhi,1743,3,4.0,Apartment,18,11,12,0,Unfurnished,6.1,2,Yes,198.17
+Chennai,3053,5,5.0,Independent House,21,4,6,1,Semi-furnished,1.4,7,No,275.88
+Hyderabad,473,1,1.0,Apartment,35,10,11,1,Unfurnished,9.0,10,Yes,101.72
+Hyderabad,1628,3,3.0,Apartment,22,13,19,1,Unfurnished,7.7,4,No,157.59
+Hyderabad,1032,2,2.0,Apartment,8,18,29,0,Semi-furnished,5.0,1,Yes,152.27
+Delhi,1768,2,3.0,Apartment,14,12,22,1,Semi-furnished,1.8,9,Yes,210.3
+Pune,1476,3,2.0,Apartment,17,3,7,0,Unfurnished,6.3,6,No,149.97
+Mumbai,1869,4,4.0,Apartment,17,20,30,1,Semi-furnished,3.0,6,No,270.43
+Chennai,2097,3,3.0,Apartment,5,12,22,1,Semi-furnished,4.6,0,Yes,205.64
+Pune,1556,3,4.0,Independent House,3,6,9,1,Unfurnished,6.7,10,Yes,186.81
+Hyderabad,2073,4,4.0,Apartment,12,15,27,0,Furnished,1.1,0,Yes,210.09
+Delhi,450,2,2.0,Apartment,32,8,15,2,Furnished,0.8,6,Yes,149.65
+Bengaluru,2325,6,6.0,Apartment,25,7,8,1,Unfurnished,2.8,6,Yes,219.87
+Pune,1656,2,2.0,Apartment,30,17,23,1,Unfurnished,13.4,5,Yes,136.4
+Chennai,2043,5,5.0,Independent House,6,18,30,1,Unfurnished,15.4,6,Yes,221.18
+Chennai,779,1,1.0,Apartment,14,11,22,1,Unfurnished,5.2,4,No,95.77
+Delhi,993,2,2.0,Villa,20,7,12,2,Semi-furnished,7.9,6,No,160.44
+Hyderabad,1530,3,3.0,Independent House,15,18,30,1,Furnished,3.9,4,No,205.33
+Pune,1441,2,3.0,Apartment,15,3,9,1,Furnished,4.3,5,Yes,151.22
+Bengaluru,1606,3,3.0,Apartment,12,15,22,1,Unfurnished,3.4,7,Yes,189.48
+Pune,2046,4,4.0,Apartment,1,12,14,1,Semi-furnished,8.5,8,Yes,207.93
+Hyderabad,479,1,2.0,Villa,30,17,32,1,Unfurnished,11.0,1,No,97.78
+Hyderabad,1986,4,4.0,Apartment,33,8,21,0,Semi-furnished,4.3,10,Yes,182.95
+Bengaluru,1455,3,4.0,Apartment,2,17,20,2,Unfurnished,4.3,1,No,190.33
+Bengaluru,1338,2,2.0,Apartment,14,0,9,2,Furnished,3.6,3,Yes,174.4
+Bengaluru,641,1,2.0,Apartment,18,15,27,1,Furnished,11.2,3,No,127.3
+Chennai,1727,4,4.0,Apartment,28,1,9,2,Unfurnished,7.2,3,Yes,155.43
+Chennai,450,1,1.0,Apartment,35,13,17,1,Semi-furnished,1.8,3,Yes,114.24
+Bengaluru,1807,4,4.0,Apartment,14,4,19,1,Semi-furnished,13.2,3,No,157.34
+Bengaluru,629,1,1.0,Independent House,26,20,25,1,Semi-furnished,0.3,4,Yes,113.26
+Hyderabad,1479,2,3.0,Apartment,33,16,22,1,Semi-furnished,10.5,8,No,171.06
+Pune,1384,2,2.0,Apartment,29,2,8,1,Unfurnished,8.1,9,Yes,148.09
+Bengaluru,2093,3,3.0,Apartment,10,18,32,1,Semi-furnished,4.3,3,No,217.15
+Hyderabad,1352,3,3.0,Villa,29,5,13,0,Unfurnished,4.2,2,No,167.67
+Bengaluru,1068,3,3.0,Apartment,14,11,22,1,Semi-furnished,3.7,7,Yes,172.43
+Pune,1171,2,2.0,Villa,0,1,15,1,Unfurnished,1.8,0,No,170.88
+Hyderabad,2150,5,4.0,Apartment,27,2,16,1,Semi-furnished,12.5,4,No,174.5
+Pune,1745,4,4.0,Independent House,30,5,18,0,Furnished,4.1,2,Yes,198.56
+Pune,1238,2,3.0,Apartment,12,11,25,1,Unfurnished,1.8,6,Yes,163.92
+Chennai,1320,2,2.0,Independent House,16,11,26,1,Unfurnished,12.0,0,Yes,162.65
+Chennai,588,2,2.0,Apartment,13,17,32,0,Semi-furnished,5.7,9,No,132.38
+Chennai,1664,3,3.0,Villa,4,3,13,1,Unfurnished,5.9,2,Yes,203.51
+Bengaluru,482,1,1.0,Villa,35,15,17,1,Semi-furnished,13.8,5,No,95.45
+Mumbai,1863,3,2.0,Apartment,0,0,2,1,Semi-furnished,6.5,6,Yes,283.11
+Pune,1521,2,2.0,Apartment,20,6,18,0,Unfurnished,2.5,5,No,133.13
+Bengaluru,2763,4,,Apartment,0,3,8,1,Furnished,6.5,4,Yes,273.47
+Chennai,845,2,2.0,Apartment,24,2,15,1,Semi-furnished,2.0,2,No,102.88
+Bengaluru,1394,2,1.0,Apartment,32,12,27,1,Semi-furnished,2.9,8,Yes,157.91
+Pune,2439,6,6.0,Independent House,23,18,28,1,Unfurnished,5.1,5,Yes,252.53
+Chennai,2105,3,3.0,Apartment,21,14,26,1,Unfurnished,7.8,2,Yes,187.48
+Delhi,1067,1,1.0,Apartment,29,17,22,1,Unfurnished,2.6,2,No,148.18
+Delhi,1573,3,3.0,Villa,35,12,19,1,Furnished,3.6,4,Yes,209.61
+Pune,1451,4,4.0,Apartment,31,1,16,1,Furnished,3.6,9,No,159.03
+Pune,1605,3,3.0,Apartment,8,7,20,2,Semi-furnished,8.7,10,Yes,174.45
+Mumbai,1066,2,2.0,Apartment,20,17,21,1,Unfurnished,4.2,4,Yes,194.16
+Bengaluru,1401,1,1.0,Apartment,29,0,15,1,Semi-furnished,13.0,4,No,132.39
+Mumbai,571,1,1.0,Apartment,10,2,10,1,Semi-furnished,2.9,1,Yes,194.89
+Pune,1524,2,3.0,Apartment,24,17,30,1,Semi-furnished,2.7,6,Yes,163.83
+Hyderabad,1698,2,1.0,Apartment,0,1,9,2,Unfurnished,10.3,2,Yes,142.74
+Hyderabad,1325,2,2.0,Apartment,31,20,30,1,Furnished,6.1,9,No,169.84
+Mumbai,562,1,1.0,Apartment,22,15,18,0,Unfurnished,18.0,5,No,142.25
+Hyderabad,1994,3,3.0,Apartment,26,13,19,1,Unfurnished,10.1,2,Yes,176.37
+Bengaluru,1650,3,3.0,Apartment,29,11,22,1,Furnished,1.4,10,No,182.62
+Bengaluru,1051,1,2.0,Apartment,7,1,14,1,Semi-furnished,4.1,8,No,135.83
+Hyderabad,1296,3,3.0,Apartment,16,8,10,1,Unfurnished,5.1,3,No,171.75
+Bengaluru,625,1,1.0,Apartment,30,16,18,2,Semi-furnished,4.9,1,Yes,113.37
+Mumbai,886,2,2.0,Apartment,5,18,29,1,Furnished,3.7,2,No,174.3
+Hyderabad,1154,3,2.0,Apartment,29,9,16,1,Unfurnished,4.8,4,Yes,139.64
+Mumbai,2126,5,5.0,Independent House,10,17,30,1,Semi-furnished,5.0,4,No,304.22
+Mumbai,1098,2,2.0,Apartment,20,16,18,1,Unfurnished,2.6,9,Yes,208.89
+Bengaluru,1802,3,3.0,Apartment,18,1,7,0,Unfurnished,8.5,10,No,168.06
+Hyderabad,1154,2,3.0,Apartment,24,13,14,1,Semi-furnished,12.1,8,No,118.63
+Chennai,1586,3,3.0,Apartment,30,12,23,1,Semi-furnished,6.9,9,No,142.35
+Hyderabad,1372,2,3.0,Apartment,12,11,24,1,Unfurnished,5.5,1,Yes,175.59
+Bengaluru,1930,3,3.0,Independent House,6,16,19,1,Unfurnished,3.9,1,No,209.56
+Delhi,1156,2,2.0,Apartment,15,18,23,1,Semi-furnished,5.1,9,Yes,157.96
+Delhi,585,1,1.0,Apartment,22,11,24,0,Semi-furnished,5.5,6,No,126.88
+Mumbai,690,1,1.0,Apartment,27,6,7,0,Semi-furnished,1.8,2,Yes,165.8
+Bengaluru,1157,2,3.0,Independent House,27,20,35,2,Furnished,8.2,8,No,161.07
+Chennai,763,1,1.0,Apartment,12,20,34,2,Unfurnished,3.0,1,Yes,101.03
+Chennai,1676,2,3.0,Apartment,33,14,17,1,Semi-furnished,10.7,8,Yes,142.53
+Bengaluru,1194,3,3.0,Independent House,2,13,16,1,Semi-furnished,4.7,9,Yes,209.73
+Chennai,2756,5,4.0,Apartment,4,2,13,1,Semi-furnished,8.3,5,Yes,249.2
+Hyderabad,494,1,1.0,Apartment,0,8,9,1,Unfurnished,6.8,7,Yes,119.45
+Hyderabad,1562,3,3.0,Independent House,33,4,12,1,Unfurnished,1.4,8,No,171.28
+Pune,830,1,2.0,Independent House,6,10,11,0,Unfurnished,10.1,9,No,130.82
+Hyderabad,1179,1,2.0,Independent House,21,17,25,1,Unfurnished,2.3,6,No,141.14
+Hyderabad,1528,3,2.0,Apartment,29,4,10,1,Furnished,2.9,3,No,153.87
+Mumbai,450,1,1.0,Apartment,27,20,31,1,Semi-furnished,3.1,2,Yes,173.34
+Delhi,1580,3,2.0,Independent House,34,2,16,0,Semi-furnished,1.0,3,Yes,214.15
+Pune,2497,5,5.0,Apartment,1,2,10,1,Semi-furnished,4.8,0,Yes,220.16
+Mumbai,1201,3,2.0,Independent House,14,20,30,1,Semi-furnished,8.7,7,Yes,226.23
+Delhi,1593,3,3.0,Apartment,18,2,12,1,Semi-furnished,10.5,4,No,194.19
+Hyderabad,2014,3,3.0,Villa,25,15,30,1,Semi-furnished,3.7,7,No,245.96
+Pune,1360,3,4.0,Apartment,22,16,20,1,Semi-furnished,4.2,0,No,172.52
+Bengaluru,1130,2,2.0,Apartment,20,6,10,1,Unfurnished,7.1,3,No,122.84
+Hyderabad,450,2,2.0,Apartment,11,1,7,2,Semi-furnished,3.8,4,Yes,130.53
+Mumbai,1803,3,2.0,Apartment,3,6,18,0,Semi-furnished,9.2,0,No,233.76
+Bengaluru,1388,1,2.0,Apartment,15,1,14,2,Semi-furnished,4.0,9,Yes,188.66
+Pune,893,2,2.0,Independent House,9,14,19,1,Furnished,2.0,6,No,161.8
+Hyderabad,1520,4,3.0,Apartment,19,18,20,1,Semi-furnished,4.9,9,Yes,165.02
+Hyderabad,1129,3,3.0,Apartment,28,20,30,1,Semi-furnished,1.2,8,Yes,162.31
+Delhi,1159,3,4.0,Apartment,19,16,25,1,Unfurnished,4.9,0,Yes,183.04
+Hyderabad,1783,3,2.0,Independent House,20,16,22,0,Semi-furnished,5.6,9,Yes,198.14
+Hyderabad,714,2,2.0,Apartment,1,18,21,2,Furnished,2.3,0,Yes,138.73
+Bengaluru,2026,3,3.0,Apartment,23,16,29,1,Furnished,5.4,9,Yes,195.77
+Pune,681,1,1.0,Villa,15,13,26,1,Furnished,3.4,7,Yes,162.02
+Pune,1086,1,1.0,Apartment,4,20,32,1,Unfurnished,2.2,9,No,146.32
+Pune,2508,4,3.0,Apartment,7,6,15,0,Semi-furnished,,5,Yes,222.23
+Hyderabad,2070,3,3.0,Villa,28,8,12,0,Furnished,1.3,1,Yes,218.39
+Bengaluru,1504,3,3.0,Apartment,33,19,26,1,Semi-furnished,11.4,1,No,154.47
+Mumbai,933,2,2.0,Villa,18,6,8,1,Semi-furnished,3.3,1,Yes,209.6
+Chennai,1159,2,2.0,Independent House,35,6,10,1,Semi-furnished,5.5,8,No,132.71
+Chennai,1490,2,2.0,Apartment,6,3,10,1,Semi-furnished,3.7,5,Yes,141.25
+Chennai,1471,2,1.0,Apartment,10,5,12,1,Unfurnished,11.6,2,Yes,161.31
+Mumbai,1400,2,2.0,Apartment,33,12,14,1,Unfurnished,2.2,1,Yes,202.44
+Hyderabad,1433,3,3.0,Apartment,6,18,33,0,Furnished,4.4,0,Yes,159.66
+Bengaluru,1332,3,3.0,Apartment,23,2,7,1,Furnished,2.9,2,No,126.04
+Pune,657,2,1.0,Apartment,7,14,22,1,Furnished,8.3,8,No,135.05
+Bengaluru,1166,2,3.0,Apartment,11,16,23,1,Unfurnished,5.4,9,Yes,173.78
+Mumbai,1953,2,2.0,Independent House,17,18,26,1,Unfurnished,4.3,6,No,257.77
+Pune,697,1,1.0,Apartment,12,15,28,1,Unfurnished,1.4,10,Yes,136.57
+Mumbai,1346,3,2.0,Independent House,31,3,15,1,Furnished,15.0,4,Yes,224.33
+Mumbai,999,2,2.0,Villa,35,10,24,1,Semi-furnished,3.7,3,No,206.56
+Pune,1511,2,2.0,Independent House,18,19,25,0,Furnished,1.9,7,No,174.61
+Delhi,1236,3,3.0,Independent House,18,19,23,1,Unfurnished,1.0,1,Yes,184.94
+Pune,2263,5,6.0,Independent House,1,12,19,0,Semi-furnished,1.2,10,Yes,261.93
+Mumbai,1729,3,3.0,Apartment,8,20,29,0,Semi-furnished,4.3,8,Yes,275.61
+Bengaluru,729,1,1.0,Apartment,1,14,20,1,Unfurnished,8.3,0,Yes,124.76
+Pune,1819,3,3.0,Villa,30,1,8,1,Furnished,5.2,2,No,214.69
+Pune,1024,2,2.0,Apartment,8,19,22,2,Semi-furnished,1.1,6,Yes,160.73
+Hyderabad,1133,3,4.0,Independent House,12,3,12,1,Unfurnished,4.3,8,No,163.65
+Bengaluru,1623,3,2.0,Villa,30,7,18,1,Unfurnished,10.0,2,Yes,222.49
+Delhi,1180,3,3.0,Apartment,25,5,13,1,Furnished,3.2,8,Yes,205.26
+Chennai,1941,4,4.0,Apartment,22,15,29,1,Semi-furnished,5.2,5,Yes,215.53
+Hyderabad,1024,1,1.0,Apartment,1,0,15,1,Semi-furnished,3.3,7,Yes,136.21
+Bengaluru,1110,3,3.0,Apartment,20,13,27,1,Semi-furnished,6.0,4,Yes,187.09
+Hyderabad,1089,2,2.0,Apartment,20,18,20,1,Semi-furnished,2.2,4,No,136.71
+Hyderabad,1139,1,2.0,Independent House,11,16,30,1,Semi-furnished,0.2,4,No,154.28
+Delhi,2055,2,2.0,Apartment,26,6,12,1,Furnished,1.5,1,No,178.97
+Pune,1796,3,3.0,Apartment,33,18,25,1,Unfurnished,,2,Yes,173.66
+Bengaluru,2390,5,5.0,Independent House,9,7,14,1,Semi-furnished,4.0,1,No,231.18
+Pune,2697,5,6.0,Apartment,11,14,19,1,Unfurnished,3.0,8,No,252.15
+Hyderabad,883,2,2.0,Independent House,11,10,24,1,Unfurnished,3.0,4,No,120.3
+Bengaluru,1489,4,4.0,Apartment,30,1,11,1,Unfurnished,8.4,4,Yes,188.45
+Chennai,803,1,1.0,Independent House,2,0,15,1,Furnished,1.8,9,Yes,156.52
+Chennai,1022,2,2.0,Apartment,32,3,18,2,Unfurnished,4.3,9,No,146.93
+Delhi,1103,2,3.0,Apartment,27,19,26,2,Semi-furnished,1.1,2,Yes,156.08
+Chennai,869,1,1.0,Apartment,17,20,31,1,Semi-furnished,6.9,3,Yes,139.2
+Pune,871,2,2.0,Apartment,21,8,16,1,Unfurnished,5.1,4,Yes,93.05
+Mumbai,1371,1,2.0,Apartment,32,20,28,1,Semi-furnished,14.8,9,Yes,204.5
+Delhi,781,2,2.0,Independent House,27,1,13,1,Furnished,1.7,7,Yes,155.36
+Chennai,1913,3,2.0,Independent House,9,20,31,1,Unfurnished,12.0,5,No,179.39
+Delhi,945,3,3.0,Apartment,1,4,18,1,Unfurnished,1.9,2,No,155.31
+Mumbai,2995,5,5.0,Apartment,23,0,12,1,Furnished,3.2,4,Yes,309.69
+Mumbai,1202,3,4.0,Independent House,5,15,25,1,Unfurnished,1.3,0,Yes,214.98
+Hyderabad,1490,3,2.0,Independent House,3,8,22,0,Unfurnished,14.7,7,No,160.0
+Chennai,738,1,1.0,Apartment,35,6,8,1,Furnished,5.6,10,Yes,109.12
+Pune,2388,4,4.0,Apartment,17,15,27,2,Furnished,5.7,8,Yes,251.98
+Pune,2066,4,5.0,Villa,23,6,12,1,Semi-furnished,,3,Yes,234.1
+Chennai,1613,3,3.0,Apartment,7,15,22,0,Semi-furnished,0.4,5,Yes,198.59
+Delhi,709,1,2.0,Apartment,3,4,16,2,Furnished,3.1,10,No,140.39
+Delhi,1566,3,4.0,Independent House,2,1,6,1,Semi-furnished,2.7,4,Yes,217.51
+Bengaluru,833,1,1.0,Apartment,12,6,20,1,Semi-furnished,0.7,9,No,148.26
+Chennai,2254,6,6.0,Independent House,0,12,20,0,Furnished,3.3,6,Yes,257.98
+Mumbai,1895,3,3.0,Apartment,15,4,10,1,Semi-furnished,4.3,5,No,233.37
+Bengaluru,1502,4,4.0,Independent House,11,3,8,0,Semi-furnished,5.9,6,No,203.5
+Hyderabad,450,1,1.0,Villa,18,15,22,1,Unfurnished,0.4,2,Yes,120.7
+Hyderabad,909,2,3.0,Villa,21,10,25,1,Semi-furnished,1.4,4,Yes,152.45
+Mumbai,1828,2,2.0,Villa,11,9,11,2,Semi-furnished,2.1,3,Yes,286.74
+Pune,2117,4,,Independent House,16,5,13,1,Unfurnished,8.6,8,No,205.78
+Delhi,2060,4,5.0,Apartment,2,0,13,2,Semi-furnished,8.5,6,No,227.5
+Pune,574,2,2.0,Villa,10,1,9,2,Semi-furnished,5.4,4,Yes,135.61
+Delhi,1616,3,4.0,Villa,35,14,23,0,Unfurnished,3.2,9,Yes,205.07
+Bengaluru,2009,5,6.0,Apartment,35,1,7,1,Unfurnished,9.0,4,No,181.4
+Mumbai,538,1,1.0,Apartment,17,5,8,1,Unfurnished,5.0,10,No,174.74
+Hyderabad,1446,4,3.0,Apartment,33,19,29,1,Unfurnished,8.7,6,Yes,158.65
+Pune,1601,3,3.0,Apartment,18,7,21,1,Semi-furnished,5.6,9,Yes,190.19
+Mumbai,1285,4,5.0,Independent House,4,15,23,1,Semi-furnished,0.8,10,Yes,269.23
+Delhi,450,1,1.0,Apartment,31,7,14,1,Unfurnished,0.4,3,No,97.32
+Mumbai,1271,2,2.0,Apartment,14,19,21,1,Semi-furnished,3.0,2,No,186.12
+Hyderabad,1270,1,1.0,Apartment,22,17,32,1,Unfurnished,7.4,9,No,123.01
+Bengaluru,1369,4,4.0,Apartment,23,9,23,0,Unfurnished,2.6,2,Yes,156.41
+Hyderabad,1140,3,3.0,Villa,11,14,28,0,Furnished,10.2,8,No,167.04
+Hyderabad,1206,2,1.0,Apartment,26,8,14,0,Semi-furnished,7.0,1,Yes,143.61
+Chennai,1428,3,4.0,Apartment,18,19,29,2,Semi-furnished,9.6,9,No,173.44
+Chennai,1693,4,4.0,Apartment,13,7,14,2,Furnished,3.0,7,Yes,226.43
+Mumbai,1283,4,5.0,Independent House,10,17,21,1,,1.8,5,No,236.75
+Mumbai,1225,1,1.0,Independent House,26,12,16,0,Unfurnished,1.6,4,Yes,228.3
+Chennai,1501,3,4.0,Apartment,8,13,19,1,Semi-furnished,6.0,7,No,190.08
+Mumbai,450,1,1.0,Apartment,4,7,16,1,Semi-furnished,0.9,4,No,163.61
+Hyderabad,1712,2,1.0,Apartment,31,17,19,1,Unfurnished,,4,No,164.54
+Hyderabad,1450,3,,Apartment,11,15,26,1,Furnished,2.5,2,Yes,194.35
+Chennai,1472,2,1.0,Independent House,23,17,24,1,Unfurnished,4.8,1,No,146.62
+Mumbai,1978,4,4.0,Apartment,25,16,30,0,Furnished,2.2,9,Yes,267.9
+Hyderabad,450,2,3.0,Apartment,30,3,8,1,Semi-furnished,8.5,8,Yes,89.14
+Pune,450,1,1.0,Apartment,22,18,19,2,Semi-furnished,9.7,4,No,54.05
+Chennai,1601,3,3.0,Apartment,25,17,22,1,Unfurnished,0.2,9,No,165.21
+Hyderabad,1446,3,3.0,Apartment,30,5,20,0,Furnished,5.7,6,Yes,149.59
+Bengaluru,1544,3,3.0,Apartment,33,20,25,2,Semi-furnished,2.6,6,No,159.43
+Delhi,1196,2,2.0,Apartment,1,11,22,1,Unfurnished,7.7,1,Yes,179.24
+Chennai,1815,3,3.0,Apartment,26,6,19,1,Unfurnished,5.8,5,No,139.44
+Hyderabad,1963,4,4.0,Apartment,6,4,9,1,Semi-furnished,4.7,1,No,207.05
+Mumbai,1716,3,4.0,Villa,32,7,17,2,Unfurnished,3.7,7,No,261.95
+Bengaluru,1307,1,1.0,Apartment,1,0,4,1,Semi-furnished,1.0,0,No,152.88
+Mumbai,450,1,1.0,Apartment,8,14,20,1,Semi-furnished,16.2,5,No,149.13
+Bengaluru,1873,4,3.0,Apartment,6,14,19,1,Unfurnished,1.4,4,No,188.34
+Pune,2122,4,4.0,Independent House,21,14,25,0,Semi-furnished,12.1,1,Yes,212.75
+Bengaluru,1805,3,3.0,Villa,0,11,25,1,,6.6,5,Yes,235.16
+Bengaluru,966,2,3.0,Independent House,0,7,11,0,Furnished,2.8,2,No,168.63
+Delhi,1821,3,3.0,Apartment,18,15,20,1,Furnished,2.4,2,Yes,226.27
+Hyderabad,1923,4,4.0,Independent House,34,18,31,1,Unfurnished,0.9,9,No,190.24
+Hyderabad,2307,3,3.0,Apartment,19,1,8,1,Semi-furnished,4.2,3,Yes,188.29
+Bengaluru,968,1,1.0,Independent House,16,8,16,1,Semi-furnished,0.9,4,No,162.11
+Chennai,1325,3,4.0,Independent House,23,20,31,1,Furnished,8.9,0,Yes,171.53
+Mumbai,1861,3,2.0,Apartment,19,18,21,1,,5.0,3,No,227.56
+Delhi,1482,3,3.0,Apartment,13,20,34,0,Semi-furnished,,3,No,195.29
+Bengaluru,835,1,2.0,Apartment,21,3,9,2,Furnished,4.4,7,Yes,159.38
+Bengaluru,1678,3,3.0,Apartment,0,9,19,2,Unfurnished,5.1,1,No,204.32
+Hyderabad,1768,4,5.0,Independent House,8,2,9,1,Semi-furnished,3.2,10,Yes,210.36
+Pune,1498,3,3.0,Apartment,24,18,30,1,Unfurnished,3.5,1,No,128.62
+Delhi,1571,3,4.0,Independent House,12,10,20,0,Semi-furnished,12.9,7,No,182.23
+Chennai,1308,2,2.0,Villa,1,5,8,0,Unfurnished,8.3,0,Yes,164.03
+Pune,2263,4,4.0,Apartment,4,1,4,1,Furnished,6.4,9,Yes,251.63
+Bengaluru,955,2,1.0,Apartment,31,15,29,2,Unfurnished,2.8,7,Yes,128.21
+Delhi,1127,3,3.0,Apartment,11,17,25,1,Unfurnished,0.6,9,Yes,179.85
+Pune,1456,3,3.0,Independent House,0,18,23,1,Furnished,5.9,10,No,187.46
+Hyderabad,1933,3,2.0,Apartment,26,20,23,2,Furnished,4.4,9,Yes,196.51
+Bengaluru,626,1,1.0,Apartment,19,17,19,1,Semi-furnished,3.4,6,No,118.36
+Hyderabad,729,1,2.0,Apartment,16,16,30,1,Semi-furnished,3.9,9,No,103.49
+Hyderabad,450,1,2.0,Villa,32,17,32,1,Unfurnished,1.5,1,No,124.96
+Hyderabad,1468,3,2.0,Apartment,11,20,26,1,Semi-furnished,1.9,7,No,171.88
+Pune,835,2,3.0,Apartment,20,9,13,2,Unfurnished,8.3,10,Yes,161.24
+Chennai,1238,3,2.0,Villa,26,15,22,1,Unfurnished,0.4,4,No,145.65
+Bengaluru,1814,4,4.0,Apartment,21,17,20,1,Furnished,7.5,10,No,226.6
+Bengaluru,1097,3,4.0,Apartment,7,2,11,1,Semi-furnished,10.5,5,No,171.19
+Delhi,1577,2,1.0,Apartment,24,14,24,2,Unfurnished,5.8,5,Yes,180.7
+Mumbai,1285,2,1.0,Apartment,26,7,22,1,Unfurnished,5.6,3,Yes,190.55
+Pune,1820,3,2.0,Apartment,4,2,7,1,Furnished,1.9,1,No,173.52
+Bengaluru,1711,3,3.0,Apartment,5,3,6,0,Unfurnished,2.1,9,No,179.45
+Delhi,1069,1,2.0,Apartment,24,2,5,2,Unfurnished,2.9,7,Yes,158.75
+Hyderabad,1357,2,1.0,Apartment,4,18,24,1,Unfurnished,1.2,4,No,159.04
+Bengaluru,2024,3,2.0,Apartment,31,16,26,1,Unfurnished,2.0,10,Yes,182.44
+Delhi,1666,3,3.0,Apartment,3,2,3,2,Unfurnished,4.4,2,Yes,240.23
+Pune,682,1,1.0,Apartment,35,13,25,0,Furnished,2.8,8,Yes,104.86
+Mumbai,1811,4,4.0,Independent House,24,13,20,1,Unfurnished,4.7,4,Yes,256.87
+Pune,853,2,3.0,Independent House,15,10,22,1,Semi-furnished,8.3,6,Yes,131.65
+Chennai,2227,6,6.0,Apartment,9,12,19,1,Semi-furnished,4.7,0,Yes,217.79
+Bengaluru,2013,4,5.0,Independent House,12,19,22,1,Semi-furnished,5.7,6,Yes,231.6
+Bengaluru,1609,3,3.0,Independent House,26,10,11,1,Semi-furnished,0.9,7,Yes,200.02
+Bengaluru,1536,3,4.0,Apartment,27,13,22,0,Semi-furnished,8.2,10,Yes,178.65
+Hyderabad,1335,3,3.0,Villa,7,11,20,0,Semi-furnished,0.8,3,Yes,208.77
+Mumbai,1823,4,3.0,Independent House,19,8,21,0,Semi-furnished,2.6,0,No,251.01
+Bengaluru,1246,4,4.0,Apartment,35,18,32,2,Semi-furnished,1.5,0,No,164.71
+Pune,1580,2,1.0,Apartment,9,8,11,1,Semi-furnished,0.6,1,Yes,170.42
+Mumbai,1930,4,5.0,Apartment,24,16,21,1,Semi-furnished,4.5,3,Yes,260.71
+Mumbai,1141,2,2.0,Apartment,6,12,16,1,Unfurnished,6.0,9,No,202.88
+Bengaluru,1111,1,2.0,Independent House,30,14,16,1,Semi-furnished,10.6,2,No,150.46
+Pune,793,2,2.0,Apartment,6,15,16,0,Semi-furnished,5.0,1,No,122.43
+Delhi,865,2,2.0,Apartment,10,15,17,1,Unfurnished,2.0,0,No,144.81
+Chennai,450,1,1.0,Apartment,16,11,19,1,Furnished,2.7,4,No,92.56
+Mumbai,1851,3,3.0,Independent House,13,12,15,1,Unfurnished,0.7,6,No,258.22
+Delhi,2445,3,3.0,Apartment,6,10,13,1,Unfurnished,3.0,3,Yes,251.85
+Mumbai,2234,3,3.0,Independent House,23,7,9,2,Furnished,4.0,5,No,278.68
+Hyderabad,556,2,3.0,Apartment,0,15,26,1,Unfurnished,5.8,2,No,104.94
+Pune,1849,3,3.0,Apartment,35,18,28,1,Unfurnished,7.0,8,No,176.3
+Hyderabad,2232,3,2.0,Apartment,1,14,29,0,Unfurnished,5.7,0,Yes,219.45
+Chennai,1199,2,2.0,Apartment,12,16,18,0,Furnished,1.8,2,Yes,175.05
+Delhi,1506,2,2.0,Apartment,33,17,21,1,Semi-furnished,1.4,6,Yes,178.77
+Pune,450,1,1.0,Independent House,5,7,14,2,Semi-furnished,6.6,9,Yes,135.39
+Bengaluru,1597,3,3.0,Apartment,2,1,11,2,Semi-furnished,0.6,4,No,166.97
+Hyderabad,865,1,1.0,Apartment,26,7,9,1,Semi-furnished,14.1,0,No,104.42
+Delhi,1560,2,1.0,Independent House,2,15,19,1,Furnished,2.2,6,Yes,206.43
+Hyderabad,591,1,1.0,Independent House,32,17,24,1,Semi-furnished,8.9,2,No,83.54
+Hyderabad,1749,4,4.0,Apartment,16,10,11,1,Unfurnished,2.5,3,Yes,191.37
+Bengaluru,2013,5,5.0,Independent House,31,16,22,1,Furnished,6.1,10,Yes,225.85
+Hyderabad,1019,1,1.0,Apartment,8,1,13,0,Semi-furnished,1.4,10,Yes,134.67
+Pune,825,2,2.0,Apartment,5,13,21,0,,4.2,2,Yes,118.16
+Pune,450,1,1.0,Apartment,34,14,21,2,Unfurnished,0.7,6,No,94.86
+Bengaluru,1303,4,5.0,Independent House,27,10,18,1,Semi-furnished,5.1,5,No,161.49
+Hyderabad,1130,1,1.0,Independent House,32,15,30,1,Unfurnished,1.4,10,No,139.53
+Hyderabad,597,2,2.0,Apartment,11,10,18,1,Semi-furnished,1.6,10,Yes,125.94
+Bengaluru,1699,3,3.0,Apartment,14,10,19,1,Unfurnished,2.9,3,No,192.99
+Hyderabad,1203,4,4.0,Apartment,20,12,26,2,Semi-furnished,3.4,0,Yes,169.33
+Chennai,858,2,2.0,Apartment,16,16,19,0,Unfurnished,5.8,0,Yes,85.43
+Hyderabad,1145,1,2.0,Apartment,8,5,7,0,Furnished,5.4,0,No,149.65
+Bengaluru,2039,3,4.0,Apartment,13,6,13,1,Unfurnished,4.5,8,No,197.67
+Bengaluru,1782,4,4.0,Apartment,21,8,13,1,Unfurnished,7.5,8,No,190.14
+Bengaluru,1378,3,3.0,Apartment,1,4,8,0,Semi-furnished,5.3,9,Yes,173.4
+Hyderabad,1791,3,3.0,Apartment,12,7,9,0,Semi-furnished,5.6,1,No,178.51
+Hyderabad,811,2,2.0,Villa,10,7,21,1,Semi-furnished,1.6,0,Yes,193.43
+Mumbai,1468,3,3.0,Apartment,2,6,16,1,Semi-furnished,7.9,1,Yes,232.84
+Hyderabad,1531,3,3.0,Apartment,4,8,19,0,Unfurnished,7.2,6,No,158.59
+Pune,1192,1,1.0,Apartment,17,10,12,1,Furnished,4.6,0,No,128.27
+Pune,1690,3,3.0,Apartment,3,14,20,1,Semi-furnished,7.1,7,No,162.47
+Bengaluru,1021,2,2.0,Apartment,12,6,16,1,Unfurnished,3.9,9,No,165.76
+Bengaluru,1730,4,4.0,Apartment,20,17,25,2,Semi-furnished,11.0,1,Yes,195.13
+Mumbai,1754,4,4.0,Apartment,31,10,21,1,Semi-furnished,4.3,8,No,222.49
+Mumbai,450,1,1.0,Apartment,3,15,26,1,Semi-furnished,3.8,6,No,155.45
+Bengaluru,2105,4,4.0,Apartment,15,2,9,2,Semi-furnished,5.4,10,Yes,228.23
+Bengaluru,450,1,1.0,Apartment,3,3,15,1,Unfurnished,12.5,2,Yes,116.32
+Bengaluru,1111,2,2.0,Apartment,15,9,13,1,Semi-furnished,2.6,2,Yes,138.5
+Pune,2014,4,4.0,Apartment,17,7,9,1,Unfurnished,5.1,0,No,197.19
+Chennai,1275,2,1.0,Independent House,28,10,24,1,Unfurnished,2.7,7,No,139.34
+Hyderabad,644,1,1.0,Independent House,15,3,4,1,Furnished,3.8,9,No,115.03
+Bengaluru,848,2,2.0,Apartment,33,9,14,1,Semi-furnished,2.0,0,Yes,118.19
+Delhi,2015,4,4.0,Independent House,4,14,16,0,Unfurnished,5.5,5,Yes,269.38
+Hyderabad,450,1,2.0,Independent House,1,15,19,2,Unfurnished,4.1,7,Yes,112.7
+Pune,2071,4,4.0,Apartment,0,5,11,1,Semi-furnished,7.0,8,Yes,207.76
+Chennai,1420,3,4.0,Apartment,12,7,9,1,Unfurnished,8.3,10,Yes,175.84
+Hyderabad,794,2,2.0,Independent House,6,11,19,1,Unfurnished,9.2,7,Yes,143.57
+Hyderabad,1129,2,2.0,Apartment,3,10,24,1,Unfurnished,2.8,10,Yes,149.05
+Hyderabad,891,2,1.0,Apartment,8,16,19,1,Semi-furnished,5.4,10,Yes,158.9
+Delhi,1926,3,3.0,Apartment,35,8,22,0,Semi-furnished,9.6,10,No,210.11
+Hyderabad,1853,4,4.0,Apartment,28,14,21,1,Unfurnished,2.0,4,Yes,191.35
+Hyderabad,504,1,1.0,Villa,0,18,27,1,Unfurnished,4.4,4,Yes,135.09
+Hyderabad,1228,2,2.0,Apartment,32,6,13,1,Semi-furnished,,4,No,126.01
+Hyderabad,975,2,2.0,Apartment,7,17,22,1,Semi-furnished,12.4,10,No,141.05
+Chennai,2161,3,2.0,Apartment,14,6,8,2,,9.5,3,No,168.56
+Bengaluru,707,1,1.0,Apartment,11,7,16,1,Unfurnished,6.0,8,No,138.67
+Pune,2332,3,3.0,Independent House,14,13,27,0,Semi-furnished,6.0,6,No,242.51
+Pune,1432,3,3.0,Independent House,27,13,21,0,Furnished,2.3,0,No,157.61
+Mumbai,811,2,2.0,Villa,25,11,20,1,Semi-furnished,10.2,5,No,201.46
+Hyderabad,1077,2,2.0,Apartment,21,4,14,1,Unfurnished,3.2,2,Yes,147.41
+Mumbai,1009,3,3.0,Apartment,22,2,8,1,Semi-furnished,2.4,8,Yes,232.21
+Chennai,749,1,1.0,Apartment,26,19,21,1,Unfurnished,8.6,4,Yes,119.95
+Hyderabad,1502,5,5.0,Apartment,6,18,26,1,Unfurnished,3.0,3,Yes,164.06
+Mumbai,775,1,1.0,Villa,14,18,32,2,Unfurnished,2.5,0,Yes,203.63
+Mumbai,450,1,1.0,Apartment,3,10,15,0,Furnished,7.2,1,Yes,174.53
+Bengaluru,1241,2,2.0,Apartment,25,18,32,1,Unfurnished,1.5,8,Yes,154.56
+Delhi,458,1,1.0,Apartment,15,9,22,2,Furnished,6.1,9,Yes,166.23
+Pune,1036,2,2.0,Independent House,22,1,5,1,Semi-furnished,4.4,3,Yes,163.48
+Chennai,950,2,3.0,Apartment,20,4,13,1,Semi-furnished,6.8,9,Yes,118.11
+Delhi,971,3,4.0,Independent House,9,5,17,1,Unfurnished,5.6,6,Yes,178.99
+Bengaluru,2551,5,5.0,Independent House,4,7,15,0,Semi-furnished,17.6,3,Yes,240.42
+Mumbai,1481,3,3.0,Independent House,35,19,30,0,Unfurnished,4.7,4,No,212.42
+Bengaluru,1585,2,2.0,Apartment,10,6,20,1,,3.0,7,Yes,186.27
+Mumbai,473,1,2.0,Apartment,3,12,22,0,Unfurnished,4.1,10,Yes,190.11
+Chennai,1090,2,2.0,Apartment,11,5,18,1,Unfurnished,5.6,5,Yes,121.07
+Hyderabad,1568,2,2.0,Independent House,32,13,26,1,Semi-furnished,11.9,3,Yes,124.37
+Bengaluru,887,1,1.0,Villa,9,11,24,2,Unfurnished,6.3,8,Yes,149.08
+Bengaluru,1949,5,4.0,Apartment,35,3,16,2,Unfurnished,2.2,5,Yes,186.07
+Hyderabad,789,1,1.0,Apartment,16,9,13,1,Furnished,22.0,4,Yes,96.77
+Hyderabad,1292,1,2.0,Apartment,31,2,3,1,Unfurnished,8.1,5,No,123.82
+Bengaluru,1128,2,3.0,Apartment,23,18,21,0,Unfurnished,2.0,5,No,128.17
+Hyderabad,1540,3,2.0,Apartment,1,14,18,0,Unfurnished,1.6,1,Yes,158.85
+Hyderabad,1098,2,2.0,Apartment,18,19,30,1,Unfurnished,1.3,0,Yes,126.03
+Chennai,1301,3,3.0,Independent House,15,18,26,1,Semi-furnished,3.9,7,No,150.1
+Chennai,1320,3,3.0,Apartment,7,4,12,1,Unfurnished,4.1,1,Yes,143.07
+Chennai,1046,1,1.0,Apartment,19,14,15,1,Semi-furnished,2.4,5,No,115.06
+Bengaluru,1717,3,2.0,Apartment,3,2,13,1,Semi-furnished,1.2,8,Yes,217.05
+Delhi,1581,2,3.0,Apartment,25,20,26,1,Unfurnished,1.6,2,Yes,176.11
+Pune,1401,2,3.0,Independent House,29,16,28,1,Furnished,6.4,4,Yes,161.74
+Hyderabad,1213,2,2.0,Apartment,3,14,16,1,Furnished,3.3,10,No,159.94
+Hyderabad,1888,3,3.0,Apartment,17,20,25,1,Unfurnished,1.8,0,No,191.84
+Chennai,1320,3,3.0,Apartment,23,17,18,2,Unfurnished,4.4,8,No,144.98
+Hyderabad,1281,3,3.0,Apartment,2,18,23,1,Unfurnished,5.1,1,Yes,177.9
+Pune,1508,3,2.0,Apartment,14,2,16,1,Unfurnished,5.5,9,No,141.88
+Delhi,2383,4,4.0,Apartment,9,0,8,1,Semi-furnished,4.3,4,Yes,251.88
+Hyderabad,713,2,1.0,Apartment,1,20,27,0,Semi-furnished,3.8,0,Yes,120.03
+Hyderabad,1873,2,3.0,Apartment,28,5,10,1,Semi-furnished,9.1,7,No,151.24
+Delhi,450,1,1.0,Apartment,16,8,12,1,Unfurnished,1.7,1,No,112.45
+Pune,1570,3,3.0,Apartment,27,0,11,1,Unfurnished,3.5,3,Yes,179.74
+Hyderabad,2316,5,5.0,Apartment,21,13,28,0,Furnished,0.7,5,Yes,220.43
+Delhi,1719,3,4.0,Villa,31,17,29,2,Furnished,3.1,8,Yes,242.8
+Delhi,1544,2,2.0,Apartment,35,17,29,2,Unfurnished,4.7,4,Yes,161.04
+Pune,1142,1,1.0,Apartment,21,12,20,0,Semi-furnished,7.2,9,Yes,114.75
+Chennai,1467,2,2.0,Apartment,12,13,15,1,Semi-furnished,0.7,5,No,147.91
+Bengaluru,1311,3,3.0,Independent House,15,10,21,1,Semi-furnished,4.6,3,Yes,176.17
+Hyderabad,1018,2,3.0,Apartment,29,9,22,1,Semi-furnished,13.1,3,No,106.55
+Pune,1291,1,1.0,Villa,15,11,19,1,Furnished,5.7,8,Yes,180.79
+Bengaluru,1559,2,3.0,Apartment,18,19,21,0,Unfurnished,1.4,7,Yes,159.31
+Chennai,1028,1,1.0,Independent House,6,5,16,1,Unfurnished,3.1,1,Yes,129.26
+Mumbai,1007,2,2.0,Apartment,35,9,23,1,Furnished,5.9,8,Yes,199.92
+Hyderabad,702,1,1.0,Apartment,23,12,16,1,Unfurnished,2.5,4,Yes,90.37
+Pune,1665,2,2.0,Apartment,11,11,14,1,Unfurnished,4.9,3,No,156.47
+Hyderabad,1750,3,3.0,Apartment,21,0,12,1,Semi-furnished,4.7,1,No,169.99
+Mumbai,1577,3,3.0,Independent House,14,6,11,1,Semi-furnished,3.9,10,Yes,245.4
+Bengaluru,1981,3,3.0,Independent House,5,13,24,1,Semi-furnished,1.3,0,No,224.54
+Chennai,1498,3,4.0,Apartment,31,14,25,1,Semi-furnished,2.3,10,No,137.6
+Pune,1666,4,,Apartment,31,15,19,2,Semi-furnished,14.0,0,Yes,174.97
+Bengaluru,1617,2,2.0,Apartment,30,20,21,1,Unfurnished,3.0,5,No,170.61
+Chennai,1400,2,2.0,Apartment,13,14,23,2,Semi-furnished,3.3,1,No,150.43
+Chennai,1158,3,3.0,Apartment,9,12,19,1,Semi-furnished,3.2,5,No,162.21
+Pune,2668,5,5.0,Apartment,1,6,19,1,Furnished,7.1,9,Yes,257.51
+Mumbai,1201,2,3.0,Apartment,26,7,13,1,Unfurnished,3.4,6,No,185.25
+Delhi,1084,3,3.0,Independent House,11,17,21,1,Unfurnished,4.0,5,Yes,207.94
+Bengaluru,1689,3,3.0,Independent House,32,9,22,1,Semi-furnished,4.6,1,No,205.33
+Pune,1589,4,3.0,Independent House,31,15,27,0,Unfurnished,7.6,10,No,157.95
+Hyderabad,677,2,2.0,Apartment,4,2,12,0,Unfurnished,4.0,4,Yes,117.94
+Mumbai,2067,4,4.0,Villa,33,2,17,0,Furnished,4.3,5,No,290.82
+Pune,1398,3,3.0,Apartment,5,4,16,2,Semi-furnished,2.6,9,Yes,179.66
+Bengaluru,839,2,3.0,Apartment,17,4,17,2,Unfurnished,5.0,6,Yes,147.17
+Hyderabad,2104,5,6.0,Apartment,17,12,24,1,Unfurnished,6.1,8,No,218.98
+Delhi,1794,3,2.0,Independent House,34,13,20,0,Unfurnished,6.4,2,No,181.59
+Bengaluru,755,1,1.0,Apartment,23,11,12,2,Semi-furnished,12.6,5,Yes,125.5
+Chennai,2427,4,4.0,Independent House,31,6,16,1,Semi-furnished,2.1,5,No,216.33
+Hyderabad,1812,4,4.0,Apartment,21,12,24,1,Unfurnished,4.1,1,Yes,165.66
+Delhi,1444,2,2.0,Independent House,29,2,17,1,Unfurnished,3.4,4,No,161.8
+Hyderabad,2325,5,6.0,Independent House,30,9,20,1,Unfurnished,11.2,9,No,207.71
+Hyderabad,1538,3,3.0,Villa,30,3,12,0,Unfurnished,6.5,10,No,191.16
+Mumbai,1435,2,1.0,Apartment,14,1,10,1,Unfurnished,1.0,9,Yes,237.78
+Delhi,1087,3,3.0,Apartment,13,3,5,1,Semi-furnished,2.4,10,Yes,194.32
+Hyderabad,1770,5,5.0,Independent House,35,2,3,1,Unfurnished,3.1,10,No,194.9
+Pune,1712,4,4.0,Apartment,27,10,11,1,Unfurnished,1.1,2,Yes,179.52
+Chennai,1458,4,3.0,Apartment,33,11,25,1,Semi-furnished,4.3,9,Yes,163.93
+Mumbai,1016,2,2.0,Independent House,20,12,24,1,Semi-furnished,2.7,6,No,211.48
+Bengaluru,1521,2,2.0,Apartment,33,9,13,2,Unfurnished,13.0,9,No,157.46
+Pune,1412,1,1.0,Independent House,25,3,10,1,Unfurnished,5.0,7,No,126.15
+Mumbai,717,1,1.0,Apartment,26,0,8,1,Unfurnished,3.0,1,No,140.22
+Chennai,641,1,1.0,Independent House,6,14,18,1,Unfurnished,1.8,6,No,105.48
+Mumbai,1761,3,3.0,Apartment,20,20,27,1,Semi-furnished,3.8,8,Yes,267.89
+Pune,450,1,1.0,Apartment,26,5,11,1,Unfurnished,10.5,1,No,89.88
+Hyderabad,1563,3,4.0,Independent House,27,4,15,0,Semi-furnished,3.4,5,No,139.84
+Delhi,1187,1,1.0,Apartment,34,6,18,1,Semi-furnished,3.9,7,No,171.91
+Mumbai,2170,4,3.0,Apartment,11,4,6,1,Unfurnished,8.3,5,Yes,266.67
+Mumbai,1179,3,3.0,Apartment,10,4,11,1,Unfurnished,4.9,8,Yes,230.19
+Hyderabad,1813,3,3.0,Apartment,34,10,25,2,Unfurnished,7.0,1,Yes,173.56
+Hyderabad,1232,3,3.0,Apartment,35,16,30,1,Unfurnished,5.3,3,No,149.58
+Mumbai,1513,2,2.0,Apartment,6,14,26,1,Semi-furnished,5.0,10,Yes,245.8
+Hyderabad,1855,4,4.0,Independent House,13,20,32,0,Unfurnished,0.9,5,No,184.65
+Delhi,1196,3,2.0,Apartment,34,7,8,0,Semi-furnished,1.6,1,No,150.21
+Bengaluru,1998,4,4.0,Apartment,7,10,25,1,Semi-furnished,4.5,1,Yes,224.48
+Chennai,903,2,2.0,Apartment,28,7,19,1,Semi-furnished,1.9,6,No,110.71
+Delhi,1612,2,3.0,Apartment,4,0,14,0,Semi-furnished,3.8,10,Yes,219.5
+Bengaluru,1957,4,4.0,Apartment,6,8,22,1,Semi-furnished,1.5,0,Yes,216.29
+Bengaluru,1813,3,3.0,Villa,28,5,9,1,Furnished,8.4,1,Yes,204.27
+Chennai,2504,5,5.0,Apartment,21,10,11,1,Furnished,2.1,4,Yes,219.55
+Pune,1030,2,2.0,Apartment,19,3,13,1,Unfurnished,1.8,2,No,114.49
+Bengaluru,691,2,2.0,Independent House,30,15,22,1,Unfurnished,1.2,1,Yes,132.54
+Chennai,903,2,2.0,Apartment,11,17,18,0,Unfurnished,6.3,3,Yes,93.59
+Delhi,1813,3,3.0,Apartment,18,20,25,0,Unfurnished,3.8,7,Yes,201.52
+Pune,1724,2,2.0,Independent House,21,1,16,0,Semi-furnished,8.2,9,No,143.74
+Hyderabad,1506,3,3.0,Apartment,26,2,8,1,Unfurnished,2.6,3,Yes,148.8
+Bengaluru,832,2,2.0,Apartment,11,20,24,0,Semi-furnished,1.5,7,Yes,167.65
+Bengaluru,1872,4,4.0,Independent House,22,17,27,1,Semi-furnished,3.7,9,No,200.25
+Hyderabad,776,1,1.0,Apartment,16,12,22,2,Unfurnished,9.3,0,Yes,118.53
+Hyderabad,2087,3,3.0,Apartment,19,6,11,1,Semi-furnished,0.9,9,Yes,250.68
+Chennai,3022,6,6.0,Apartment,31,10,23,1,Unfurnished,4.8,2,Yes,265.89
+Bengaluru,1652,3,2.0,Independent House,14,11,20,0,Semi-furnished,5.2,7,No,195.7
+Delhi,1771,3,3.0,Independent House,24,17,20,1,Semi-furnished,10.3,8,No,222.43
+Bengaluru,1179,2,1.0,Villa,33,11,16,2,Unfurnished,2.0,9,Yes,160.17
+Hyderabad,454,2,1.0,Apartment,27,0,13,1,Semi-furnished,0.8,4,No,68.97
+Mumbai,1119,1,2.0,Independent House,35,14,16,1,Unfurnished,2.8,7,No,193.98
+Delhi,849,1,1.0,Apartment,21,16,17,2,Semi-furnished,6.9,0,No,140.69
+Bengaluru,654,1,1.0,Apartment,10,6,16,1,Semi-furnished,4.0,4,No,134.99
+Hyderabad,2397,4,4.0,Apartment,35,2,9,1,Unfurnished,5.6,10,No,194.88
+Hyderabad,1600,3,4.0,Independent House,23,2,6,1,Semi-furnished,1.6,1,Yes,185.12
+Pune,1659,4,4.0,Apartment,8,17,25,0,Furnished,3.3,1,Yes,192.93
+Pune,1280,2,2.0,Apartment,11,9,12,0,Semi-furnished,4.1,7,No,145.85
+Bengaluru,1355,3,3.0,Apartment,9,11,17,0,Semi-furnished,1.0,5,No,172.46
+Hyderabad,1981,2,1.0,Apartment,30,20,24,2,Semi-furnished,4.1,5,Yes,176.27
+Pune,1432,3,3.0,Villa,3,1,10,1,Unfurnished,3.0,2,No,189.43
+Delhi,1742,3,2.0,Independent House,26,4,15,1,,19.8,1,No,183.47
+Chennai,1342,2,2.0,Apartment,19,17,31,1,Furnished,3.9,8,No,147.26
+Pune,1262,3,3.0,Independent House,2,11,13,1,Unfurnished,10.6,3,No,166.29
+Hyderabad,676,1,1.0,Apartment,22,0,5,2,Unfurnished,5.5,8,Yes,123.64
+Bengaluru,450,1,1.0,Independent House,27,14,18,1,Unfurnished,3.6,4,No,115.44
+Bengaluru,1306,2,2.0,Apartment,26,2,11,1,Unfurnished,9.6,4,No,121.6
+Mumbai,1481,1,1.0,Apartment,19,16,24,1,Unfurnished,1.4,2,Yes,216.69
+Mumbai,743,1,1.0,Apartment,12,16,30,2,Unfurnished,2.8,7,Yes,175.08
+Delhi,1431,3,4.0,Apartment,5,17,31,2,Semi-furnished,7.2,3,No,197.38
+Delhi,1480,1,1.0,Apartment,0,9,21,1,Unfurnished,0.4,9,Yes,189.58
+Delhi,450,1,1.0,Apartment,12,5,8,0,Unfurnished,3.8,4,Yes,139.71
+Delhi,947,1,2.0,Villa,22,18,19,1,Semi-furnished,3.8,8,Yes,200.38
+Hyderabad,1674,4,4.0,Apartment,1,11,25,1,Unfurnished,4.7,5,Yes,210.41
+Hyderabad,1663,4,4.0,Apartment,35,13,28,2,Semi-furnished,3.3,4,Yes,191.89
+Bengaluru,815,1,1.0,Apartment,21,2,6,0,Semi-furnished,7.0,4,No,108.64
+Pune,1537,4,3.0,Apartment,10,13,14,1,Furnished,2.1,4,No,173.41
+Hyderabad,2012,3,3.0,Apartment,34,12,23,2,Semi-furnished,7.7,5,No,203.89
+Mumbai,1877,4,4.0,Apartment,6,6,15,2,Unfurnished,,9,Yes,269.38
+Chennai,1398,2,2.0,Independent House,34,16,30,1,Unfurnished,5.0,7,Yes,133.38
+Pune,1193,3,4.0,Apartment,10,2,11,2,Furnished,8.9,0,Yes,167.18
+Hyderabad,1104,2,2.0,Villa,13,15,27,0,Semi-furnished,2.0,0,No,164.93
+Bengaluru,1707,2,2.0,Apartment,15,20,32,1,Semi-furnished,2.4,0,No,201.96
+Hyderabad,1557,3,4.0,Apartment,35,11,12,0,Semi-furnished,7.8,7,Yes,163.27
+Mumbai,1796,3,3.0,Apartment,9,2,5,2,Unfurnished,4.5,2,No,237.37
+Pune,1523,2,3.0,Independent House,35,11,23,2,Semi-furnished,0.8,4,Yes,193.01
+Chennai,1900,4,3.0,Independent House,12,11,14,0,Semi-furnished,4.6,9,Yes,187.22
+Bengaluru,1502,2,2.0,Apartment,10,11,15,0,Furnished,6.2,1,No,160.93
+Bengaluru,1882,4,3.0,Apartment,22,5,17,1,Unfurnished,8.1,1,Yes,174.32
+Bengaluru,1929,4,4.0,Apartment,24,13,17,1,Semi-furnished,4.9,0,No,161.28
+Mumbai,1008,2,2.0,Apartment,12,5,8,1,Unfurnished,5.7,3,Yes,204.76
+Mumbai,456,1,2.0,Villa,4,11,12,0,Furnished,11.3,0,No,175.63
+Hyderabad,2299,4,5.0,Apartment,14,12,20,1,Unfurnished,7.3,6,Yes,232.23
+Delhi,1591,3,3.0,Apartment,19,13,23,1,Semi-furnished,3.2,8,Yes,212.47
+Hyderabad,507,2,2.0,Villa,1,16,27,1,Unfurnished,3.5,2,Yes,154.81
+Delhi,1057,3,3.0,Independent House,2,18,32,0,Semi-furnished,8.6,5,No,176.67
+Hyderabad,1875,4,5.0,Independent House,33,16,26,2,Semi-furnished,4.8,3,No,183.66
+Bengaluru,1296,5,5.0,Apartment,1,16,28,1,Unfurnished,4.3,0,No,177.94
+Mumbai,1168,2,3.0,Apartment,14,18,22,1,Semi-furnished,3.1,5,Yes,229.84
+Hyderabad,2220,4,4.0,Apartment,27,5,11,1,Furnished,8.4,7,Yes,210.33
+Bengaluru,874,2,2.0,Apartment,11,6,11,2,Furnished,2.0,2,Yes,142.39
+Pune,1011,1,1.0,Apartment,17,11,12,1,Unfurnished,2.8,8,No,107.6
+Bengaluru,1566,3,3.0,Apartment,3,9,24,1,Semi-furnished,8.4,10,Yes,200.73
+Chennai,1665,3,3.0,Apartment,28,14,18,1,Semi-furnished,8.3,0,Yes,148.67
+Mumbai,1723,4,5.0,Apartment,22,0,7,2,Semi-furnished,15.8,1,No,220.39
+Mumbai,1951,3,3.0,Apartment,30,2,8,1,Semi-furnished,3.8,3,No,231.19
+Bengaluru,1559,3,3.0,Apartment,31,15,16,1,Semi-furnished,3.2,9,Yes,177.04
+Pune,1719,4,4.0,Apartment,12,17,31,1,Unfurnished,3.4,1,Yes,188.0
+Bengaluru,1307,3,3.0,Apartment,1,6,10,1,Unfurnished,0.9,5,Yes,188.96
+Bengaluru,1484,3,3.0,Independent House,12,6,8,2,Unfurnished,0.5,5,No,217.66
+Hyderabad,1509,2,3.0,Independent House,5,11,17,2,Unfurnished,4.9,1,Yes,193.37
+Delhi,1568,4,5.0,Apartment,19,10,13,1,Unfurnished,3.0,0,No,211.35
+Delhi,1875,4,4.0,Apartment,5,3,18,1,Unfurnished,2.2,1,Yes,210.73
+Mumbai,1755,2,2.0,Apartment,33,10,13,2,Semi-furnished,4.3,0,No,194.92
+Pune,1474,2,2.0,Apartment,21,17,22,2,Semi-furnished,5.0,5,No,155.82
+Pune,1005,2,3.0,Apartment,9,15,20,1,Unfurnished,3.6,10,Yes,160.65
+Pune,1487,3,3.0,Villa,33,17,18,0,Semi-furnished,3.7,3,Yes,191.95
+Pune,1435,3,2.0,Apartment,27,13,14,1,Furnished,3.0,2,Yes,176.83
+Bengaluru,1556,3,4.0,Apartment,15,18,26,2,Furnished,6.5,2,No,149.74
+Hyderabad,2664,5,6.0,Independent House,5,5,9,1,Furnished,2.6,10,Yes,299.57
+Hyderabad,1162,2,2.0,Apartment,12,0,2,1,Furnished,1.8,10,No,159.54
+Delhi,1682,3,3.0,Apartment,21,2,7,1,Semi-furnished,2.9,7,Yes,184.11
+Pune,2038,4,4.0,Apartment,27,20,25,1,Furnished,4.7,5,Yes,215.06
+Delhi,1504,3,3.0,Villa,9,13,20,1,Furnished,6.8,1,No,223.87
+Hyderabad,2736,5,5.0,Apartment,26,5,20,1,Unfurnished,12.8,10,No,231.85
+Pune,1242,1,1.0,Apartment,10,17,22,1,Furnished,4.3,0,No,156.3
+Hyderabad,1628,3,3.0,Independent House,8,6,17,1,Semi-furnished,10.7,1,No,182.16
+Bengaluru,1011,2,2.0,Apartment,16,12,24,1,Semi-furnished,2.5,7,No,127.41
+Hyderabad,1257,2,2.0,Independent House,5,5,6,1,Furnished,2.1,2,Yes,174.32
+Hyderabad,1587,3,3.0,Apartment,14,1,9,1,Unfurnished,5.5,1,No,133.96
+Delhi,1915,4,5.0,Apartment,12,5,12,1,Unfurnished,6.1,6,No,224.95
+Bengaluru,1626,2,2.0,Apartment,10,4,12,0,Semi-furnished,4.6,0,No,188.61
+Chennai,2143,3,4.0,Villa,27,11,14,0,Semi-furnished,20.1,2,No,173.07
+Pune,1398,2,1.0,Apartment,11,0,7,1,Furnished,2.6,7,Yes,157.35
+Bengaluru,1267,3,3.0,Apartment,25,5,7,0,Furnished,9.4,2,No,133.62
+Pune,2937,6,6.0,Villa,25,11,26,2,Semi-furnished,2.2,8,No,282.15
+Hyderabad,1667,4,4.0,Apartment,23,8,17,2,Furnished,6.4,1,Yes,187.95
+Delhi,1054,1,1.0,Independent House,9,13,14,0,Unfurnished,4.2,6,No,160.04
+Mumbai,1068,2,2.0,Apartment,29,13,21,1,Furnished,4.8,0,Yes,202.16
+Mumbai,932,2,2.0,Apartment,8,20,34,1,Unfurnished,5.5,8,Yes,218.25
+Pune,1965,4,4.0,Independent House,9,17,29,1,Semi-furnished,4.3,8,Yes,240.15
+Hyderabad,1250,3,3.0,Independent House,31,4,9,2,Unfurnished,3.7,8,No,136.89
+Delhi,1520,2,2.0,Apartment,12,14,28,1,Semi-furnished,0.7,3,No,211.0
+Bengaluru,1415,3,3.0,Villa,25,13,16,0,Unfurnished,7.5,2,Yes,205.63
+Hyderabad,1852,4,3.0,Villa,1,12,16,0,Unfurnished,1.4,10,Yes,259.44
+Bengaluru,984,2,2.0,Independent House,22,16,19,1,Semi-furnished,3.0,8,Yes,161.96
+Mumbai,858,1,1.0,Apartment,31,3,17,2,Semi-furnished,5.1,2,Yes,160.7
+Chennai,1573,3,3.0,Apartment,25,7,18,1,Unfurnished,1.6,0,Yes,140.1
+Mumbai,1781,1,1.0,Apartment,20,17,25,1,Semi-furnished,3.7,3,Yes,219.63
+Mumbai,1633,3,3.0,Apartment,30,18,29,0,Unfurnished,7.0,7,No,216.33
+Hyderabad,1005,1,1.0,Apartment,10,0,4,2,Unfurnished,3.0,4,Yes,145.89
+Delhi,1823,3,3.0,Apartment,13,9,11,1,Unfurnished,3.7,8,No,227.6
+Bengaluru,1041,2,1.0,Apartment,2,5,18,1,Semi-furnished,1.9,5,No,147.02
+Chennai,1163,2,2.0,Apartment,25,3,18,1,Semi-furnished,3.2,10,Yes,140.04
+Hyderabad,931,1,2.0,Apartment,26,1,2,1,Semi-furnished,1.4,9,No,121.19
+Delhi,2166,4,5.0,Apartment,27,11,12,0,Semi-furnished,4.7,5,Yes,221.93
+Bengaluru,1798,3,3.0,Apartment,26,14,23,1,Semi-furnished,1.1,9,Yes,212.53
+Hyderabad,1783,4,4.0,Villa,4,11,12,1,Semi-furnished,2.5,4,Yes,237.32
+Pune,2136,3,3.0,Independent House,23,7,18,1,Furnished,4.2,0,Yes,211.34
+Hyderabad,2997,5,6.0,Apartment,27,16,31,1,Unfurnished,3.5,3,No,252.58
+Hyderabad,510,1,2.0,Apartment,7,13,18,1,Unfurnished,5.3,4,No,110.57
+Chennai,1044,2,,Independent House,17,19,24,1,Unfurnished,3.7,10,No,150.54
+Bengaluru,1111,2,1.0,Apartment,32,7,20,0,Semi-furnished,0.7,9,Yes,135.71
+Delhi,982,2,2.0,Independent House,14,5,11,1,Semi-furnished,1.6,1,No,178.27
+Bengaluru,857,1,2.0,Apartment,27,9,13,1,Unfurnished,4.0,0,Yes,122.51
+Chennai,1285,1,2.0,Apartment,19,10,12,1,Furnished,8.2,5,Yes,137.41
+Pune,781,1,1.0,Apartment,23,9,22,1,Furnished,7.3,5,No,110.74
+Chennai,1634,3,3.0,Independent House,22,17,31,0,Unfurnished,19.8,8,Yes,166.27
+Pune,1478,2,2.0,Villa,23,0,2,1,Unfurnished,2.7,2,Yes,190.68
+Pune,1715,4,4.0,Independent House,28,11,24,1,Unfurnished,6.8,8,Yes,172.11
+Delhi,1729,3,4.0,Apartment,32,9,12,2,Unfurnished,6.5,4,Yes,213.02
+Bengaluru,1782,3,3.0,Independent House,10,4,7,1,Furnished,11.0,3,No,199.98
+Hyderabad,1245,2,1.0,Apartment,33,13,19,2,Semi-furnished,9.1,4,Yes,128.92
+Chennai,2617,5,5.0,Apartment,22,16,23,0,Unfurnished,4.9,10,No,218.39
+Mumbai,1579,3,3.0,Villa,21,11,24,1,Semi-furnished,6.1,4,Yes,244.61
+Hyderabad,450,2,3.0,Apartment,11,1,12,1,Unfurnished,5.3,6,No,75.18
+Pune,899,1,1.0,Villa,15,1,4,1,Unfurnished,3.9,9,No,153.74
+Delhi,493,1,2.0,Apartment,23,8,17,1,Unfurnished,5.8,0,No,134.23
+Mumbai,1460,3,3.0,Apartment,13,14,28,1,Semi-furnished,4.6,5,Yes,211.51
+Delhi,1383,2,2.0,Apartment,10,6,16,2,Semi-furnished,4.4,7,Yes,181.4
+Pune,1192,2,2.0,Villa,29,6,10,0,Furnished,11.3,9,No,166.14
+Chennai,2556,4,3.0,Apartment,14,18,20,2,Unfurnished,5.0,0,No,213.99
+Bengaluru,1752,3,3.0,Independent House,23,0,7,1,Semi-furnished,4.3,7,Yes,214.45
+Delhi,1849,3,3.0,Apartment,1,1,9,1,Unfurnished,3.6,8,Yes,223.63
+Bengaluru,938,1,1.0,Independent House,2,3,9,1,Unfurnished,3.4,3,No,138.5
+Chennai,900,1,1.0,Apartment,30,20,22,1,Furnished,1.5,8,Yes,124.01
+Bengaluru,1470,2,1.0,Apartment,5,10,12,2,Semi-furnished,3.9,5,Yes,152.27
+Pune,1545,3,2.0,Independent House,28,3,11,2,Unfurnished,8.5,7,No,142.84
+Chennai,450,1,2.0,Independent House,32,6,21,2,Semi-furnished,2.7,4,Yes,114.72
+Pune,1351,2,3.0,Apartment,17,20,29,2,Semi-furnished,14.5,1,Yes,163.87
+Delhi,1458,2,1.0,Apartment,31,14,21,1,Furnished,0.4,9,No,204.77
+Bengaluru,1332,1,1.0,Apartment,15,4,18,1,Semi-furnished,5.6,2,Yes,162.24
+Chennai,1003,1,1.0,Villa,34,5,16,1,Unfurnished,4.7,2,Yes,99.53
+Bengaluru,1153,2,3.0,Apartment,8,1,12,0,Semi-furnished,11.2,9,Yes,148.69
+Bengaluru,1353,3,3.0,Independent House,15,16,25,1,Unfurnished,2.4,10,Yes,212.05
+Pune,1500,2,2.0,Independent House,14,2,14,1,Unfurnished,1.4,6,Yes,197.61
+Hyderabad,1783,4,4.0,Independent House,28,6,14,1,Semi-furnished,3.4,6,No,209.13
+Hyderabad,2044,3,4.0,Apartment,1,7,17,1,Semi-furnished,3.0,3,Yes,210.76
+Chennai,1288,1,1.0,Apartment,29,13,23,1,Unfurnished,0.9,6,Yes,116.61
+Chennai,1199,3,3.0,Apartment,0,12,24,0,Semi-furnished,4.3,6,No,151.93
+Chennai,1691,4,4.0,Apartment,11,16,30,1,Semi-furnished,2.9,5,Yes,189.73
+Hyderabad,1786,4,4.0,Apartment,21,6,11,1,Semi-furnished,9.9,7,Yes,207.21
+Bengaluru,1211,2,3.0,Apartment,5,8,19,1,Unfurnished,4.4,6,Yes,170.58
+Hyderabad,1885,2,2.0,Independent House,17,8,9,1,Unfurnished,2.2,9,Yes,202.13
+Mumbai,1989,2,2.0,Apartment,35,0,8,1,Unfurnished,4.0,7,Yes,235.67
+Mumbai,2160,4,4.0,Apartment,29,15,29,1,Unfurnished,4.6,4,Yes,265.81
+Bengaluru,2428,4,4.0,Villa,1,11,21,1,Unfurnished,6.0,7,No,275.61
+Chennai,973,1,1.0,Apartment,21,9,14,0,Unfurnished,4.1,2,No,92.16
+Hyderabad,1458,3,3.0,Apartment,21,20,30,1,Unfurnished,14.1,2,No,127.52
+Bengaluru,1456,3,4.0,Villa,2,3,9,0,Unfurnished,1.5,9,Yes,238.29
+Hyderabad,1396,3,3.0,Independent House,23,20,27,1,Furnished,2.8,6,No,154.64
+Bengaluru,1093,2,2.0,Villa,18,14,18,1,Semi-furnished,2.2,0,Yes,201.91
+Chennai,633,2,2.0,Independent House,24,4,14,1,Unfurnished,3.2,3,Yes,83.69
+Delhi,1501,3,2.0,Apartment,10,14,17,1,Furnished,5.0,10,No,196.52
+Hyderabad,1027,2,2.0,Apartment,9,15,22,1,Unfurnished,4.8,7,No,151.17
+Pune,1497,3,2.0,Apartment,26,7,22,1,Unfurnished,5.9,9,Yes,157.7
+Chennai,1013,1,1.0,Villa,25,7,19,1,Semi-furnished,4.4,6,No,123.22
+Delhi,845,4,4.0,Independent House,5,17,24,1,Semi-furnished,4.5,0,Yes,189.47
+Chennai,1579,3,3.0,Apartment,7,3,18,1,Unfurnished,4.4,1,Yes,165.32
+Bengaluru,1533,3,3.0,Apartment,21,0,1,1,Unfurnished,2.9,1,Yes,166.01
+Chennai,1769,4,4.0,Apartment,29,13,28,1,Semi-furnished,2.8,8,Yes,174.54
+Bengaluru,2652,6,6.0,Apartment,7,19,25,1,Semi-furnished,2.2,8,No,270.65
+Delhi,1603,3,4.0,Independent House,7,10,23,1,Unfurnished,6.1,5,Yes,209.25
+Bengaluru,1717,2,2.0,Apartment,29,2,17,1,,0.5,7,Yes,217.99
+Chennai,857,3,3.0,Apartment,25,11,21,0,Unfurnished,4.5,6,No,106.0
+Hyderabad,742,1,1.0,Villa,32,5,15,1,,6.9,8,No,122.29
+Bengaluru,2321,4,4.0,Apartment,28,17,29,1,Unfurnished,8.1,7,No,204.81
+Mumbai,942,1,1.0,Apartment,34,12,16,1,Furnished,0.4,5,No,204.93
+Chennai,876,2,1.0,Apartment,6,7,10,1,Semi-furnished,3.0,7,No,103.83
+Pune,1428,2,2.0,Apartment,9,13,19,1,Unfurnished,2.3,3,No,158.63
+Delhi,1400,3,3.0,Apartment,8,14,22,2,Semi-furnished,2.8,8,Yes,205.23
+Mumbai,954,2,2.0,Apartment,1,14,26,0,Unfurnished,9.2,10,No,175.11
+Bengaluru,1282,4,4.0,Apartment,28,7,11,1,Unfurnished,2.3,2,Yes,148.45
+Pune,2126,5,4.0,Apartment,23,11,20,1,Semi-furnished,6.9,7,Yes,212.63
+Pune,1007,2,2.0,Apartment,3,0,1,1,Semi-furnished,4.5,1,Yes,126.16
+Chennai,683,1,2.0,Apartment,7,8,9,0,Semi-furnished,2.7,4,Yes,119.34
+Bengaluru,1968,3,3.0,Villa,6,7,22,1,Furnished,2.5,7,No,269.12
+Bengaluru,1721,4,4.0,Apartment,14,11,24,1,Unfurnished,4.9,3,No,188.66
+Delhi,1109,2,2.0,Apartment,16,19,32,0,Unfurnished,3.8,2,Yes,142.53
+Delhi,580,1,1.0,Independent House,10,20,25,1,Semi-furnished,0.9,4,Yes,147.21
+Mumbai,1040,3,4.0,Apartment,33,10,18,1,Unfurnished,1.9,1,Yes,185.57
+Delhi,1420,2,2.0,Apartment,7,13,24,1,Unfurnished,4.9,6,No,178.63
+Mumbai,2091,4,4.0,Independent House,20,2,6,1,Furnished,1.4,1,Yes,282.52
+Mumbai,880,1,2.0,Apartment,15,10,22,1,Semi-furnished,7.5,3,Yes,188.8
+Mumbai,1404,3,3.0,Apartment,13,14,25,1,Furnished,1.1,3,No,253.73
+Pune,1821,5,5.0,Independent House,29,14,21,1,Unfurnished,3.3,10,Yes,204.96
+Pune,450,1,1.0,Independent House,35,20,27,1,Unfurnished,6.3,10,Yes,85.62
+Bengaluru,2019,5,4.0,Apartment,0,9,14,0,Semi-furnished,1.7,0,Yes,241.89
+Chennai,800,1,1.0,Apartment,16,19,32,1,Furnished,1.3,1,Yes,140.64
+Bengaluru,1633,3,3.0,Apartment,4,20,35,1,Unfurnished,5.5,8,No,195.64
+Bengaluru,1586,2,2.0,Independent House,15,12,27,1,Unfurnished,7.0,3,Yes,181.58
+Pune,2047,4,4.0,Apartment,22,1,13,1,Unfurnished,3.5,7,Yes,205.23
+Bengaluru,1753,4,4.0,Apartment,14,7,13,2,Semi-furnished,2.9,10,No,203.07
+Hyderabad,450,1,1.0,Apartment,11,16,28,1,Semi-furnished,1.0,1,No,71.97
+Mumbai,1018,1,1.0,Villa,11,12,16,1,Semi-furnished,4.2,10,Yes,242.5
+Mumbai,1526,2,2.0,Apartment,10,19,33,1,Unfurnished,0.7,0,No,233.77
+Hyderabad,1343,1,1.0,Apartment,11,17,22,1,Semi-furnished,9.3,2,Yes,170.15
+Hyderabad,1713,3,4.0,Apartment,13,1,8,1,Semi-furnished,3.6,5,Yes,176.44
+Bengaluru,1884,5,4.0,Apartment,24,18,20,1,Unfurnished,1.9,9,No,208.1
+Mumbai,1785,4,4.0,Apartment,3,7,9,1,Unfurnished,2.5,6,Yes,264.77
+Mumbai,1332,1,1.0,Independent House,1,17,23,1,Semi-furnished,4.5,1,Yes,234.28
+Hyderabad,450,2,2.0,Apartment,18,10,19,2,Unfurnished,2.8,2,No,97.74
+Mumbai,1199,3,3.0,Apartment,24,9,10,1,Furnished,4.0,8,No,211.91
+Hyderabad,1679,2,3.0,Apartment,9,1,14,1,Semi-furnished,1.7,6,No,180.75
+Bengaluru,850,1,1.0,Apartment,7,2,4,2,Unfurnished,8.2,0,No,129.64
+Delhi,1797,4,4.0,Apartment,22,12,27,0,Semi-furnished,2.5,5,Yes,232.24
+Hyderabad,1950,4,5.0,Independent House,13,11,16,0,Semi-furnished,0.5,4,No,201.39
+Hyderabad,1520,2,1.0,Apartment,26,11,17,1,Unfurnished,3.0,0,Yes,147.09
+Bengaluru,450,1,2.0,Independent House,5,3,6,1,Semi-furnished,2.2,2,No,118.7
+Chennai,747,1,1.0,Apartment,4,10,23,1,Unfurnished,7.9,10,Yes,112.08
+Delhi,2487,4,4.0,Apartment,19,1,12,2,Unfurnished,1.9,7,Yes,233.18
+Delhi,1149,3,4.0,Apartment,14,3,5,1,Semi-furnished,2.8,0,Yes,175.36
+Hyderabad,450,1,1.0,Apartment,26,10,12,1,Semi-furnished,4.6,0,No,88.67
+Hyderabad,2129,4,4.0,Apartment,18,12,22,1,Unfurnished,5.9,3,Yes,200.74
+Mumbai,1457,3,3.0,Villa,12,13,26,0,Unfurnished,9.7,5,No,240.4
+Bengaluru,2058,4,4.0,Villa,5,20,22,1,Semi-furnished,2.0,4,No,258.2
+Delhi,1602,4,4.0,Independent House,5,17,21,1,Unfurnished,9.0,7,No,235.82
+Chennai,1702,4,4.0,Independent House,27,7,16,2,Furnished,7.7,1,Yes,178.38
+Hyderabad,1650,4,4.0,Apartment,8,16,18,1,Semi-furnished,2.2,0,Yes,174.42
+Mumbai,1834,4,4.0,Apartment,18,2,7,0,Furnished,2.0,7,No,250.6
+Hyderabad,2703,5,5.0,Apartment,29,18,19,0,Unfurnished,5.3,9,Yes,265.69
+Bengaluru,1984,4,3.0,Independent House,32,8,16,0,Furnished,3.9,1,Yes,193.48
+Pune,581,1,1.0,Apartment,9,15,26,2,Unfurnished,5.2,3,No,110.98
+Pune,1696,2,1.0,Apartment,3,20,27,1,Unfurnished,3.1,6,Yes,200.48
+Chennai,2078,3,2.0,Independent House,27,14,18,1,Unfurnished,4.2,1,Yes,157.79
+Chennai,2111,4,4.0,Apartment,24,19,26,1,Unfurnished,3.6,9,Yes,209.06
+Delhi,1215,2,1.0,Independent House,11,0,8,2,Furnished,5.2,2,Yes,198.64
+Delhi,2091,5,5.0,Apartment,21,3,6,1,Semi-furnished,1.9,5,Yes,234.38
+Pune,1960,4,4.0,Apartment,6,13,15,1,Semi-furnished,4.4,3,No,189.64
+Hyderabad,2865,6,6.0,Independent House,25,11,14,1,Semi-furnished,9.6,7,Yes,258.47
+Chennai,1037,3,4.0,Apartment,26,2,17,1,Semi-furnished,9.2,2,No,110.16
+Delhi,1171,2,3.0,Apartment,10,15,26,1,Semi-furnished,4.8,1,No,164.71
+Bengaluru,1282,3,3.0,Apartment,16,1,3,1,Furnished,1.9,5,No,160.8
+Pune,1180,2,3.0,Apartment,12,20,25,1,Semi-furnished,12.6,9,Yes,146.29
+Bengaluru,960,3,4.0,Apartment,1,3,10,2,Semi-furnished,5.2,6,No,176.09
+Hyderabad,450,1,1.0,Apartment,4,9,12,1,Unfurnished,11.8,8,Yes,86.23
+Chennai,1211,1,1.0,Apartment,34,17,30,1,Furnished,5.3,4,No,98.17
+Bengaluru,1653,3,2.0,Apartment,16,10,25,1,Unfurnished,0.3,1,Yes,200.76
+Mumbai,1179,3,3.0,Apartment,5,15,19,1,Unfurnished,12.5,4,No,198.98
+Mumbai,2514,4,4.0,Villa,1,14,15,1,Furnished,7.0,10,Yes,337.93
+Mumbai,1457,3,2.0,Apartment,12,19,24,1,Unfurnished,4.1,8,No,224.41
+Bengaluru,2160,4,4.0,Apartment,35,9,18,0,Unfurnished,0.8,7,Yes,211.81
+Bengaluru,1594,2,3.0,Apartment,13,20,33,1,Unfurnished,7.5,3,Yes,171.86
+Mumbai,1905,4,4.0,Apartment,35,10,16,1,Semi-furnished,5.3,6,No,245.81
+Mumbai,1604,2,2.0,Villa,17,18,23,1,Furnished,14.8,6,Yes,244.08
+Pune,2203,4,4.0,Apartment,27,15,19,1,Furnished,11.1,7,No,195.27
+Delhi,1481,3,3.0,Independent House,28,2,3,2,Semi-furnished,11.6,9,No,158.01
+Hyderabad,1723,3,4.0,Apartment,1,13,14,1,Furnished,4.7,7,No,215.17
+Mumbai,1651,3,3.0,Independent House,0,18,25,1,Semi-furnished,4.5,2,No,253.56
+Hyderabad,1291,3,3.0,Apartment,33,2,12,1,Furnished,5.4,2,No,147.23
+Hyderabad,1673,3,3.0,Independent House,33,17,18,1,Unfurnished,2.4,6,No,181.43
+Pune,2679,5,,Apartment,4,2,6,1,Semi-furnished,4.2,9,Yes,263.11
+Hyderabad,1301,3,3.0,Apartment,23,18,32,1,Unfurnished,3.6,10,Yes,161.86
+Hyderabad,1681,3,4.0,Independent House,33,16,31,1,Unfurnished,8.9,6,No,174.81
+Hyderabad,2142,4,4.0,Apartment,34,3,13,1,Semi-furnished,10.1,5,Yes,177.79
+Bengaluru,2077,4,4.0,Apartment,10,15,23,1,Unfurnished,6.4,8,Yes,206.63
+Mumbai,1456,2,2.0,Apartment,29,2,11,1,Semi-furnished,2.1,10,Yes,220.2
+Hyderabad,450,1,1.0,Apartment,23,11,17,2,Semi-furnished,13.1,0,Yes,76.27
+Chennai,1734,4,4.0,Apartment,33,19,23,0,Unfurnished,7.5,3,Yes,180.5
+Mumbai,450,1,1.0,Apartment,5,4,10,0,Semi-furnished,5.1,3,No,161.19
+Hyderabad,2258,3,3.0,Apartment,21,3,14,1,Semi-furnished,6.0,6,No,189.86
+Hyderabad,1543,2,2.0,Apartment,0,8,18,1,Furnished,1.2,3,No,175.38
+Mumbai,2000,4,5.0,Apartment,12,7,18,1,Unfurnished,3.6,3,Yes,265.07
+Mumbai,954,3,3.0,Independent House,0,1,11,1,Furnished,9.4,0,No,207.56
+Pune,596,1,1.0,Apartment,15,9,10,1,Furnished,1.2,0,No,107.6
+Mumbai,1593,4,4.0,Independent House,29,5,15,1,Semi-furnished,1.1,4,Yes,247.51
+Hyderabad,1432,3,3.0,Apartment,23,2,16,1,Unfurnished,7.5,10,Yes,139.62
+Bengaluru,1180,2,2.0,Apartment,11,5,15,2,Semi-furnished,5.7,3,Yes,130.63
+Chennai,1497,2,2.0,Independent House,15,0,9,1,Semi-furnished,1.2,2,No,156.07
+Bengaluru,2972,6,6.0,Independent House,13,19,23,1,Unfurnished,3.3,2,Yes,298.01
+Mumbai,1909,3,3.0,Independent House,26,20,32,1,Furnished,5.1,10,Yes,269.06
+Pune,2027,4,4.0,Apartment,9,7,14,1,Furnished,4.7,7,Yes,233.19
+Mumbai,1914,3,3.0,Independent House,3,18,22,1,Semi-furnished,5.4,7,Yes,281.05
+Pune,2264,4,4.0,Independent House,18,9,17,2,Semi-furnished,3.2,2,Yes,247.09
+Bengaluru,1345,3,3.0,Independent House,29,19,21,1,Semi-furnished,4.9,9,No,192.57
+Hyderabad,450,1,1.0,Independent House,17,3,17,1,Semi-furnished,6.4,2,Yes,121.51
+Hyderabad,1346,3,3.0,Apartment,7,5,16,0,Furnished,6.0,10,No,151.28
+Mumbai,1896,3,3.0,Apartment,1,15,20,1,Unfurnished,3.2,10,Yes,270.84
+Hyderabad,917,1,,Apartment,33,4,16,1,Unfurnished,6.8,6,Yes,127.68
+Hyderabad,1353,4,4.0,Apartment,27,17,18,2,Unfurnished,1.9,9,No,166.44
+Hyderabad,1070,3,3.0,Independent House,5,8,14,1,Furnished,2.5,10,No,182.29
+Hyderabad,2276,4,4.0,Apartment,2,8,18,0,Unfurnished,7.5,6,No,193.22
+Mumbai,1862,4,4.0,Apartment,4,9,10,1,Furnished,6.7,8,Yes,300.12
+Bengaluru,1808,3,3.0,Independent House,13,16,27,1,Semi-furnished,3.4,6,Yes,207.6
+Delhi,1792,2,3.0,Apartment,29,0,13,1,Unfurnished,2.5,5,No,158.51
+Hyderabad,1430,3,2.0,Independent House,5,15,24,1,Furnished,2.7,3,Yes,188.53
+Chennai,1559,2,1.0,Apartment,29,16,20,1,Semi-furnished,6.2,7,No,112.3
+Pune,798,2,1.0,Apartment,0,17,29,1,Unfurnished,5.4,2,Yes,113.04
+Bengaluru,450,1,1.0,Apartment,26,20,26,1,Unfurnished,2.3,2,Yes,139.52
+Mumbai,1533,3,4.0,Apartment,10,16,28,2,Unfurnished,6.7,3,No,222.79
+Delhi,1628,3,3.0,Apartment,34,11,21,1,Unfurnished,3.3,0,No,153.61
+Mumbai,2115,4,4.0,Apartment,17,9,11,0,Unfurnished,2.0,10,No,264.78
+Hyderabad,2314,4,4.0,Apartment,9,8,10,1,Semi-furnished,2.9,2,No,205.02
+Hyderabad,2313,5,5.0,Apartment,8,17,18,0,Unfurnished,4.4,8,Yes,245.11
+Chennai,901,2,2.0,Independent House,29,8,10,1,Unfurnished,6.5,4,No,99.88
+Bengaluru,1256,1,1.0,Apartment,14,12,17,1,Unfurnished,6.2,3,No,146.84
+Chennai,1714,3,3.0,Apartment,12,2,3,1,Unfurnished,3.8,2,Yes,153.64
